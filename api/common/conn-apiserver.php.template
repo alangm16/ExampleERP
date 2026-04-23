@@ -1,0 +1,7 @@
+<?php 
+
+	$global_apiserver = "http://dev.clevertechnology.com.mx/dev/polo/cleverpanel/api";
+	$global_repopath = "/var/www/html/demo/clevercloud/repo";
+	$global_clevercloudpath = "http://dev.clevertechnology.com.mx/dev/polo/clevercloud/admin";
+	
+?>

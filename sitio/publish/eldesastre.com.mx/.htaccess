@@ -1,0 +1,17 @@
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+RewriteRule ^(.*)articulos/([^/]+)$ blog.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)articulo/([^/]+)$ blog.php?view=articulos&id=$2 [L]
+
+RewriteRule ^(.*)producto/([^/]+)$ index.php?view=producto&permalink=$2 [L]
+RewriteRule ^(.*)talleres-y-cursos/([^/]+)$ index.php?view=talleres-y-cursos&permalink=$2 [L]
+
+RewriteRule ^(.*)blog/$ blog.php?view=blog [L]
+RewriteRule ^(.*)blog/([^/]+)$ blog.php?view=blog&autor=$2 [L]
+
+RewriteRule ^(.*)libreria/$ libreria.php?view=libreria [L]
+RewriteRule ^(.*)libreria/([^/]+)$ libreria.php?view=libreria&b=$2 [L]

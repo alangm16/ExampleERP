@@ -1,0 +1,279 @@
+#header{
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    background: rgb(105,132,66);
+    background: linear-gradient(0deg, rgba(105,132,66,1) 0%, rgba(143,175,109,1) 100%);
+    /*box-shadow: 11px -3px 9px 3px #989898;*/
+}
+
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 17px;
+    z-index: 999;
+    opacity: 1;
+    visibility: visible;
+}
+
+.whatsapp-fixed-a{
+    display: block;
+    height: 60px;
+    width: 60px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 30px;
+    -webkit-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -moz-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-size: 32px;
+    color: #ffffff;
+    background: #17a943;
+}  
+
+.slide-info {
+    position: absolute;
+    top: 55%;
+}
+
+.container-banner{
+    position: relative; 
+    left: 40px;
+}
+
+.img-contacto{
+    height: 718px;
+    width: 580px;
+    border: 2px solid #d6c692;
+    border-radius: 10px;
+}
+
+.wpcf7-form label textarea {
+    height: 170px;
+}
+
+.form-row-last {
+    float: right;
+    width: calc(30% - 15px);
+}
+
+.form-row-first {
+    float: left;
+    width: calc(70% - 15px);
+}
+
+#order_review .shop_table {
+    border: 1px solid #eee;
+    border-top: none;
+    margin-bottom: 0px;
+}
+
+.slide-wrap img {
+    width: 100%;
+    min-height: 400px;
+    object-fit: cover;
+}
+
+.product-item.style-01 .product-inner {
+    height: 385px;
+}
+
+.slick-active > img.img-producto{
+    border: 2px solid #d6c792;
+    border-radius: 8px;
+    width: 99%;
+}
+
+.block-minicart .widget_shopping_cart .product_list_widget li .remove_from_cart_button {
+    cursor: pointer;
+}
+
+.cantidad-mas:before{
+    content: "\f0d8";
+    font-family: 'FontAwesome', sans-serif;
+    font-size: 15px;
+}
+
+.cantidad-menos:before{    
+    content: "\f0d7";
+    font-family: 'FontAwesome', sans-serif;
+    font-size: 15px;
+}
+
+.widget_shopping_cart .product_list_widget li a:not(.remove) {
+    overflow-wrap: break-word;
+    width: 360px;
+}
+
+.main-container {
+    padding-top: 60px;
+    padding-bottom: 0px;
+}
+
+.cart_totals > h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #0a0a0a;
+    background-color: #f8f8f8;
+    padding: 25px;
+    margin: 0;
+    border-radius: 6px 6px 0 0;
+}
+
+a:not([href]):not([tabindex]):focus, a:not([href]):not([tabindex]):hover {
+    cursor: pointer;
+}
+
+.span-agregado-a-bolsa{
+    font-size: 12px;
+    color: #ffffff !important;
+    background-color: #d6c792;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+
+.product-item.style-04 .product-inner {
+    height: 365px;
+}
+
+#img-navbar {
+    width: 65%;
+    position: relative;
+    left: 40px;
+}
+
+#img-navbar-movil{
+    max-width: none;
+    width: 170px;
+    position: relative;
+    left: -35px;
+}
+
+#formulario-contacto{
+    border-radius: 8px;
+    border: 1px solid #dedede;
+    padding: 30px;
+    margin-bottom: 45px;
+}
+
+.preloader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    background-color: #ffffff;
+    background-position: 50% 40%;
+    background-repeat: no-repeat;
+    background-image: url(../images/lillas/loading.gif);
+    background-size: 300px;
+}
+
+.preloader > span {
+    position: relative;
+    top: 48%;
+    left: 48%;
+    color: #cbb231;
+}
+
+
+.kreen-newsletter.style-03 .subtitle {
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    font-family: 'Jost';
+}
+
+.box-header-nav .main-menu .menu-item:hover > a {
+    color: #c8ab27;
+}
+
+.box-header-nav .main-menu > .menu-item > a {
+    font-size: 16px;
+    text-transform: uppercase;
+    line-height: 60px;
+    vertical-align: middle;
+    position: relative;
+    display: inline-block;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #DED8B8;
+}
+
+.header-position {
+    max-width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    background: rgb(105,132,66);
+    background: linear-gradient(0deg, rgba(105,132,66,1) 0%, rgba(143,175,109,1) 100%);
+    box-shadow: 11px -3px 9px 3px #989898;
+}
+
+.header.style-02 .header-logo-nav .box-header-nav {
+    padding-left: 0px;
+}
+
+.box-header-nav .main-menu > .menu-item > a {
+    font-size: 16px;
+    text-transform: uppercase;
+    line-height: 60px;
+    vertical-align: middle;
+    position: relative;
+    display: inline-block;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.kreen-heading.style-01 .title {
+    position: relative;
+    margin-bottom: 20px;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Jost';
+    padding-bottom: 15px;
+    font-size: 35px;
+    background-image: url(../images/title-bg.png);
+    background-position: center bottom -6px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-width: 271px;
+    font-weight: 400;
+}
+
+.w-33 {
+    width: 33.33% !important;
+}
+
+.widget_shopping_cart .kreen-mini-cart__buttons .button.continuar-comprando{
+    background-color: #3b3b3b;
+    line-height: initial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.entry-summary .cart .single_ver_bolsa::before {
+    font-weight: normal;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 9px;
+    font-family: 'Pe-icon-7-stroke', sans-serif;
+    content: none;
+    font-size: 21px;
+}
+
+.entry-summary .cart .single_ver_bolsa:hover {
+    background-color: #D6C792;
+    cursor: pointer;
+}
+
+.text-producto-en-carrito {
+    color: #D6C792;
+    font-weight: 600;
+}

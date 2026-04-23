@@ -1,0 +1,65 @@
+.custom-user-permalink {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.custom-user-permalink span:first-child {
+    width: 17%;
+    height: auto;
+}
+
+.custom-user-permalink input {
+    width: 83% ;
+}
+
+.page-content-custom {
+    width: 100% !important;
+    max-width: 1500px !important;
+    
+}
+
+.page-content-custom .card-custom-container{
+   
+    width: 95%;
+    margin: 0 auto;
+    
+}
+
+
+.page-footer-custom {
+    width: 100% !important;
+    margin: 1rem 0 0 0;
+}
+
+
+@media (max-width:768px){
+    .col-4.btn-small-element {
+        width: auto;
+    }
+}
+
+@media (max-width:500px){
+    .row-custom-mosaicos .col-custom-mosaico {
+        width: 100%;
+    }
+    .row-custom-mosaicos .col-custom-mosaico.col-custom-mosaico-icons {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+    .custom-element-interior{
+        flex-direction: row !important;
+    }
+    .switch span{
+        width: 20px;
+    }
+
+    .custom-user-permalink span:first-child {
+        width: 30%;
+    }
+
+    .custom-user-permalink input {
+        width: 70%;
+    }
+}

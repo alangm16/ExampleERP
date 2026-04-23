@@ -1,0 +1,690 @@
+/* Generales */
+strong:hover {
+	all: unset;
+    text-decoration: none;
+	font-weight: 600;
+}
+
+tr.odd td{
+	vertical-align: middle;
+}
+
+tr.odd-vertical-top td{
+	vertical-align: text-top !important;
+}
+
+.dz-remove{
+	font-size: 1em !important;
+}
+
+.border-danger{
+	border-color: red;
+}
+
+.border-success{
+	border-color: rgb(12, 89, 14);
+}
+
+.tabla-productos-vm-hl th{
+	text-align: left;
+}
+
+.tabla-productos-vm-hl tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.form-group .select2
+{
+	width: 100%!important;
+}
+
+.link-open-modal {
+	cursor: pointer;
+}
+
+.btn i {
+	padding-right: 0!important;
+}
+/* Estilos wizard */
+.dropzone .dz-preview .dz-error-message {
+    position: absolute;
+    top: -5px;
+	left: -10px
+}
+.wizard-icon {
+	background-color: #E1F0FF !important;
+}
+.wizard-number {
+	color:#3699FF !important;
+
+}
+.wizard-check {
+	color:#3699FF !important;
+}
+.wizard-step{
+	margin-bottom: 0px!important;
+}
+/* End estilos wizard */
+
+/*Carga masiva de productos */
+.success-row:hover{
+	background-color: #D1FAAF;
+}
+.warning-row:hover{
+	background-color: #FAE3AF;
+}
+.danger-row:hover{
+	background-color: #FCDCDC;
+}
+.fixed-row:hover{
+	background-color: #A8D4FF;
+}
+.discarded-row:hover{
+	background-color: #D1FAAF;
+}
+
+
+/*Tablas de entrada y salida de mercancía (ejecución de operación) */
+#tabla-productos-entrada th{
+	text-align: left;
+}
+#tabla-productos-entrada tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+/* Vistas de tablas generales de órdenes de entrada y salida*/
+.btn-detalle-orden{
+	display: block;
+	margin: 0 auto;
+}
+
+/* Botón de selección de unidades */
+
+.btn-selector {
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	color: #ffffff;
+	padding-left: 6px;
+	padding-top: 1px;
+	border-radius: 5px;
+	cursor: pointer;
+	user-select: none; 
+	transition: 0.2s;
+}
+
+/* Contador de unidades seleccionadas */
+
+.selector_unidades {
+	position: relative;
+	top: 5px;
+	user-select: none; 
+}
+
+/* Contenedor de selector de unidades y coste */
+
+.cont_selector {
+	width: 100%;
+	user-select: none; 
+}
+
+
+/* ** *** Switch descuento ejecutar entrada y salida de mercancía *** ** */
+.switch.switch-primary.switch-doble-primary:not(.switch-outline) input:empty ~ span:before
+{
+	background-color: #007be0 !important;
+}
+
+
+
+/* ***Date pickers y más *** */
+.unavailable-month {
+	background-color: #e6e6e6 !important;
+}
+
+
+/****Pestana de fotos******/
+/* Contenedor de galería */
+.compact-gallery {
+    margin-left: 0;
+    margin-right: 0;
+}
+/*Encabezado*/
+#view_tab_modal_fotos .d-flex.justify-content-between.align-items-start.mb-4 {
+  margin-top: -10px;
+}
+
+#view_tab_modal_fotos button.btn.btn-primary.font-weight-bold.btn-sm.mb-2 {
+  width: fit-content;
+}
+
+#view_tab_modal_fotos label[for="select-all"] {
+  line-height: 1.2;
+  margin-top: 2px;
+}
+.custom-position-label {
+  display: inline-block;          
+  background-color: #4a90e2;       
+  color: white;
+  padding: 0.25em 0.6em;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border-radius: 12px;
+  white-space: nowrap;             
+  overflow: visible;               
+  max-width: none;                 
+  display: inline-block; 
+  margin-bottom: 8px;
+}
+/* Card compacta */
+.compact-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    height: 298px;
+    margin-top: 10px;
+}
+/* Grip superior */
+.compact-grip {
+    text-align: center;
+    padding: 4px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    color: #6c757d;
+    font-size: 12px;
+}
+/* Imagen */
+.compact-img-container {
+    width: 100%;
+    height: 170px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.compact-img {
+	width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* Texto */
+.compact-body {
+    padding: 0px 10px 0px;
+    text-align: center;
+    flex-grow: 0;
+}
+.compact-title {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 1px;
+    line-height: 1.2;
+    display: -webkit-box;        
+    -webkit-line-clamp: 2;       
+    -webkit-box-orient: vertical; 
+    overflow: hidden;            
+    text-overflow: ellipsis;     
+    word-break: break-word;      
+    max-width: 100%;             
+}
+
+.compact-position {
+    font-size: 11px;
+    color: #6c757d;
+    display: block;
+    margin-bottom: 8px;
+}
+/* Botones */
+.compact-actions {
+    padding: 0px 10px 0px;
+    margin-top: 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+.compact-actions .btn {
+    padding: 4px 8px;
+    font-size: 12px;
+    line-height: 1.2;
+	margin: 0;
+}
+/* === Ícono de agarre horizontal === */
+.compact-grip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+  cursor: grab;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+.compact-grip i {
+  font-size: 1.3rem;
+  color: #6c757d;
+}
+/*Efecto de arrastre de tarjeta seleccionada*/
+.drag-chosen {
+  opacity: 0.8;
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 10;
+}
+/* Fantasma mientras se mueve*/
+.drag-ghost {
+  opacity: 0.5;
+  border: 2px dashed #007bff;
+  background-color: #f0f8ff;
+}
+/*Contenedor de descripciones*/
+.info-box {
+    background-color: #f0f6ff;  
+    color: #0056b3;            
+    border: 1px solid #DCEBFF; 
+    width: 100%;
+}
+
+.menu-over-modal {
+  z-index: 2000 !important;
+}
+
+/* Componente V-autocomplete de Vuetify */
+ 
+.v-label{
+    left: 0px;
+    right: auto;
+    position: absolute;
+    font-size: 10px;
+}
+.v-select.v-text-field:not(.v-text-field--single-line) input {
+    font-size: 12px;
+    font-weight: 500;
+}
+.theme--light.v-text-field--outlined:not(.v-input--is-focused):not(.v-input--has-state)>.v-input__control>.v-input__slot fieldset {
+	color: #000000;
+}
+.v-input.v-autocomplete_header.v-input--hide-details.v-input--dense.theme--light.v-text-field.v-text-field--is-booted.v-text-field--enclosed.v-text-field--outlined.v-select.v-autocomplete {
+    height: 30.8px;
+	width: 330px;
+	background-color: #e9ecef; 
+	font-weight: 900;
+}
+.v-input.v-autocomplete_modal.v-input--hide-details.v-input--dense.theme--light.v-text-field.v-text-field--is-booted.v-text-field--enclosed.v-text-field--outlined.v-select.v-autocomplete {
+    height: 35.58px;
+	width: 500px;
+	background-color: #ffffff; 
+	font-weight: 800;
+}
+/* fieldset {
+	border: 10px;
+	height: 32px;
+}
+.v-text-field--outlined.v-input fieldset {
+    border: 10px ;
+}
+.v-text-field--outlined fieldset {
+    border: 0px solid;
+}
+*/
+.v-text-field--outlined.v-input--dense .v-label {
+    top: 6px;
+}
+.v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-inner, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-outer, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-inner, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-outer, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-inner, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-outer, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-inner, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-outer {
+    margin-top: 4px;
+}
+.v-autocomplete_header.v-input__control.v-input__slot {
+	width: 100%;
+	height: 50%;
+}
+.v-autocomplete_header.v-input--outlined .v-input__control {
+	border: none; 
+}
+/* .v-text-field.v-text-field--enclosed {
+    border: 1px solid #e9ecef;
+} */
+/* .v-autocomplete_modal .v-label.theme--light {
+    color: #3F4254;
+	font-weight: normal;
+}
+.v-menu__content.theme--light.v-menu__content--fixed.menuable__content__active.v-autocomplete__content{
+	max-height: 304px; 
+	min-width: 214px; 
+	top: 223px; 
+	left: 415px; 
+	transform-origin: left top;
+}
+.v-autocomplete_header label.v-label.v-label--active.theme--light{
+    left: 0px;
+    right: auto;
+    position: absolute;
+    font-size: 15px;
+	color: rgba(0,0,0,.6) !important;
+}  */
+/* Autocomplete */
+.v-autocomplete_modal label.v-label.v-label--active.theme--light {
+    position: absolute;
+    top: 10px;    
+    transform: translate(0%, -60%);
+    font-size: 11px;	
+    color: #53a0e4 !important;
+    display: flex;    
+}
+/* Modal para impuestos en productos */
+.v-autocomplete_modal_impuestos label.v-label.v-label--active.theme--light {
+    position: absolute;
+    top: 10px;    
+    transform: translate(0%, -60%);
+    font-size: 11px;	
+    color: #53a0e4 !important;
+    display: flex;    
+}
+/* vuetify end*/ 
+
+.menu-over-modal {
+  z-index: 2000 !important;
+}
+/* Estilos para animaciones de transición */
+/* Estilos para transition-group */
+/* Clases para el nombre de transición 'transicion_desvanecer' */
+.transicion_desvanecer-enter-active, .transicion_desvanecer-leave-active {
+	transition: all 0.5s ease;
+}
+.transicion_desvanecer-enter, .transicion_desvanecer-leave-to /* .transicion_desvanecer-leave-active en versiones anteriores de Vue */ {
+	opacity: 0;
+	transform: translateY(30px); /* Desplazamiento hacia abajo en la animación */
+}
+.transicion_desvanecer-move {
+	transition: transform 0.5s;
+}
+.transicion_desvanecer-item {
+	list-style: none;
+	margin-bottom: 10px;
+	padding: 10px;
+	background-color: lightblue;
+	border-radius: 5px;
+}
+/* Estilos para transition */
+/* Clases para el nombre de transición 'transicion_fade' */
+.transicion_fade-enter-active, .transicion_fade-leave-active {
+	transition: opacity .5s;
+}
+.transicion_fade-enter, .transicion_fade-leave-to {
+	opacity: 0;
+}
+
+/* === MODAL VISTA PREVIA FACTURA === */
+.factura-preview-loading,
+.factura-preview-error {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    background-color: #F3F6F9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.factura-pdf-viewer-container {
+    width: 100%;
+    height: 100%;
+    background-color: #F3F6F9;
+    padding: 0;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+}
+
+#iframePreviewPDF {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+    flex: 1;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.factura-preview-header {
+    border-bottom: 3px solid #0073E9;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.factura-preview-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #181C32;
+    margin-bottom: 5px;
+}
+
+.factura-preview-uuid {
+    font-size: 14px;
+    color: #7E8299;
+    font-weight: 500;
+}
+
+.factura-preview-section {
+    margin-bottom: 25px;
+}
+
+.factura-preview-section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #073E;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #E4E6EF;
+}
+
+.factura-preview-row {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.factura-preview-label {
+    font-weight: 600;
+    color: #7E8299;
+    min-width: 180px;
+    font-size: 13px;
+}
+
+.factura-preview-value {
+    color: #181C32;
+    font-weight: 500;
+    font-size: 13px;
+    flex: 1;
+}
+
+.factura-preview-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.factura-preview-table thead {
+    background-color: #F3F6F9;
+}
+
+.factura-preview-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 12px;
+    color: #181C32;
+    border-bottom: 2px solid #E4E6EF;
+}
+
+.factura-preview-table td {
+    padding: 12px;
+    font-size: 13px;
+    color: #3F4254;
+    border-bottom: 1px solid #E4E6EF;
+}
+
+.factura-preview-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+.factura-preview-totales {
+    background-color: #F3F6F9;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.factura-preview-total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.factura-preview-total-label {
+    font-weight: 600;
+    color: #7E8299;
+    font-size: 14px;
+}
+
+.factura-preview-total-value {
+    font-weight: 700;
+    color: #181C32;
+    font-size: 14px;
+}
+
+.factura-preview-total-final {
+    border-top: 2px solid #3699FF;
+    padding-top: 12px;
+    margin-top: 8px;
+}
+
+.factura-preview-total-final .factura-preview-total-label,
+.factura-preview-total-final .factura-preview-total-value {
+    font-size: 18px;
+    color: #3699FF;
+}
+
+.factura-preview-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #E4E6EF;
+    text-align: center;
+}
+
+.factura-preview-qr {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.factura-preview-qr-placeholder {
+    width: 150px;
+    height: 150px;
+    border: 2px dashed #E4E6EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+}
+
+.factura-preview-sellos {
+    background-color: #FFF8DD;
+    border-left: 4px solid #FFC700;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+.factura-preview-sello-item {
+    margin-bottom: 10px;
+}
+
+.factura-preview-sello-label {
+    font-weight: 700;
+    color: #7E8299;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.factura-preview-sello-value {
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    color: #3F4254;
+    word-break: break-all;
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #E4E6EF;
+}
+
+.factura-preview-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.factura-preview-badge-success {
+    background-color: #C9F7F5;
+    color: #1BC5BD;
+}
+
+.factura-preview-badge-info {
+    background-color: #E1F0FF;
+    color: #3699FF;
+}
+
+.factura-preview-loading {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.factura-preview-loading-spinner {
+    border: 4px solid #F3F6F9;
+    border-top: 4px solid #3699FF;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.factura-preview-error {
+    text-align: center;
+    padding: 40px 20px;
+    color: #F64E60;
+}
+
+.factura-preview-error-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}

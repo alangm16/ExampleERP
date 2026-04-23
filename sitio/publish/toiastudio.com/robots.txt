@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://toiastudio.com/sitemap.xml
+
+# Disallow admin and private directories
+Disallow: /admin/
+Disallow: /api/
+Disallow: /functions/
+Disallow: /install/
+Disallow: /lang/
+Disallow: /modules/components/
+Disallow: /assets/js/
+Disallow: /assets/css/
+Disallow: /assets/images/GIFs/
+
+# Allow important pages
+Allow: /inicio
+Allow: /proyectos
+Allow: /services
+Allow: /journal
+Allow: /contacto
+Allow: /vista-proyecto
+
+# Allow assets for SEO
+Allow: /assets/images/logo-toia.png
+Allow: /assets/images/toiastudios/
+
+# Crawl delay (optional)
+Crawl-delay: 1

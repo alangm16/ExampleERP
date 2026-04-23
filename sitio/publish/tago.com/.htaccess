@@ -1,0 +1,12 @@
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+RewriteRule ^(.*)producto/([^/]+)$ index.php?view=detalleproducto&p=$2 [L]
+RewriteRule ^(.*)receta-individual/([^/]+)$ index.php?view=receta-individual&permalink=$2 [L]
+RewriteRule ^receta-individual/(.*)?$ $1 
+RewriteRule ^(.*)vista-blog/([^/]+)$ index.php?view=vista-blog&filtro=$2 [L]
+
+
+
+

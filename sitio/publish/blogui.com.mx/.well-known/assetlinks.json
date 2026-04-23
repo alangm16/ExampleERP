@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bloguis.apps",
+      "sha256_cert_fingerprints": [
+        "FA:E1:78:96:57:7D:FD:98:3A:D3:F4:F5:E2:38:46:C4:D8:F3:AD:32:07:D3:DE:C3:43:D8:39:B2:A2:2A:02:6C",
+        "EB:A1:15:23:6F:09:69:59:67:6A:AE:70:52:69:24:A8:7F:C8:7F:4C:7E:67:A9:D7:CB:FC:B6:02:AE:BA:AB:F0"
+      ]
+    }
+  }
+]

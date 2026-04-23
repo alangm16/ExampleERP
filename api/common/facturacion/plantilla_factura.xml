@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante
+xmlns:cfdi="http://www.sat.gob.mx/cfd/4"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd"
+
+    Version=""
+    Serie=""
+    Folio=""
+    Fecha=""
+    FormaPago=""
+    CondicionesDePago=""
+    SubTotal=""
+    Descuento=""
+    Moneda=""
+    TipoCambio=""
+    Total=""
+    TipoDeComprobante=""
+    Exportacion=""
+    MetodoPago=""
+    LugarExpedicion=""
+    Confirmacion=""
+    Sello=""
+    NoCertificado =""
+    Certificado=""
+
+>
+
+<cfdi:InformacionGlobal 
+Periodicidad = ""
+Meses= ""
+Anio= "">        
+</cfdi:InformacionGlobal>
+
+<cfdi:CfdiRelacionados TipoRelacion=""> 
+    <cfdi:CfdiRelacionado UUID=""> </cfdi:CfdiRelacionado>
+</cfdi:CfdiRelacionados>
+
+<cfdi:Emisor Rfc="" Nombre="" RegimenFiscal="" FacAtrAdquirente = "">    
+</cfdi:Emisor>
+
+<cfdi:Emisor
+Rfc=""	
+Nombre="" 
+DomicilioFiscalReceptor	=""
+ResidenciaFiscal=""
+NumRegIdTrib=""
+RegimenFiscalReceptor=""
+UsoCFDI=""
+email="">    
+</cfdi:Emisor>
+
+<cfdi:Receptor
+ClaveProdServ =""	
+NoIdentificacion =""	
+Cantidad =""
+ClaveUnidad=""	
+Unidad =""
+Descripcion =""	
+ValorUnitario =""	
+Importe	=""
+Descuento =""	
+ObjetoImp ="">
+</cfdi:Receptor>
+
+<cfdi:Concepto 
+ClaveProdServ=""
+NoIdentificacion="" 	
+Cantidad=""	
+ClaveUnidad=""	
+Unidad=""  	
+Descripcion="" 	
+ValorUnitario=""	
+Importe=""	
+Descuento=""	
+ObjetoImp="">
+
+    <cfdi:Impuestos>
+
+        <cfdi:Traslados>
+
+            <cfdi:Traslado
+            Base =""	
+            Impuesto=""	
+            TipoFactor=""	
+            TasaOCuota=""	
+            Importe="">        
+            </cfdi:Traslado>
+        
+        </cfdi:Traslados>
+
+        <cfdi:Retenciones>
+
+            <cfdi:Retencion
+            Base =""	
+            Impuesto=""	
+            TipoFactor=""	
+            TasaOCuota=""	
+            Importe="">        
+            </cfdi:Retencion>
+        
+        </cfdi:Retenciones>
+
+    </cfdi:Impuestos>
+
+    <cfdi:ACuentaTerceros
+    RfcACuentaTerceros=""
+    NombreACuentaTerceros=""
+    RegimenFiscalACuentaTerceros=""
+    DomicilioFiscalACuentaTerceros="">
+    </cfdi:ACuentaTerceros>
+
+    <cfdi:InformacionAduanera
+    NumeroPedimiento="">
+    </cfdi:InformacionAduanera>
+
+    <cfdi:CuentaPredial
+    Numero="">
+    </cfdi:CuentaPredial>
+
+    <cfdi:Parte
+    ClaveProdServ=""
+    NoIdentificacion=""
+    Cantidad=""
+    Unidad="" 
+    Descripcion=""
+    ValorUnitario=""
+    Importe=""
+    NumeroPedimento="">
+
+        <cfdi:InformacionAduanera
+        NumeroPedimiento="">
+        </cfdi:InformacionAduanera>
+    </cfdi:Parte>
+
+</cfdi:Concepto>
+
+<cfdi:Impuestos>
+
+        <cfdi:TotalImpuestosRetenidos TotalImpuestosRetenidos ="">
+        
+        </cfdi:TotalImpuestosRetenidos>
+
+        <cfdi:TotalImpuestosTrasladados TotalImpuestosTrasladados ="">
+        
+        </cfdi:TotalImpuestosTrasladados>
+
+        <cfdi:Retenciones>
+            <cfdi:Retencion
+            Impuesto=""	
+            Importe="">
+            </cfdi:Retencion>  
+        </cfdi:Retenciones>  
+
+        <cfdi:Traslados>
+            <cfdi:Traslado 
+            Base =""
+            Impuesto ="" 	
+            TipoFactor =""	
+            TasaOCuota =""	
+            Importe ="" >
+            </cfdi:Traslado>
+        </cfdi:Traslados>            
+        
+</cfdi:Impuestos>
+
+
+</cfdi:Comprobante>

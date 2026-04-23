@@ -1,0 +1,39 @@
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^c/([^/]+)$ tarjeta/card.php?id=$1 [L,QSA]
+RewriteRule ^r/([^/]+)$ tarjeta/redirect.php?id=$1 [L,QSA]
+
+RewriteRule ^login/([^/]+)$ tarjeta/login.php?status=$1 [L,QSA]
+RewriteRule ^conecta tarjeta/conecta.php [L,QSA]
+RewriteRule ^register-usu tarjeta/register.php?status=$1 [L,QSA]
+RewriteRule ^register/([^/]+)$ tarjeta/register.php [L,QSA]
+
+RewriteRule ^session/([^/]+)$ tarjeta/session.php?status=$1 [L,QSA]
+
+RewriteRule ^configuracion-perfil/([^/]+)$ tarjeta/configuracion-perfil.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-card/([^/]+)$ tarjeta/buzz-card.php?permalink=$1 [L,QSA]
+RewriteRule ^tarjeta-contacto/([^/]+)$ tarjeta/tarjeta-contacto.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-profile/([^/]+)$ tarjeta/buzz-profile.php?permalink=$1 [L,QSA]
+
+RewriteRule ^buzz-public/([^/]+)$ tarjeta/buzz-public.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-mosaics/([^/]+)$ tarjeta/buzz-mosaics.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-reservaciones/([^/]+)$ tarjeta/buzz-reservaciones.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-private/([^/]+)$ tarjeta/buzz-private.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-redes/([^/]+)$ tarjeta/buzz-redes.php?permalink=$1 [L,QSA]
+
+RewriteRule ^suscripcion/([^/]+)$ tarjeta/suscripcion.php?permalink=$1 [L,QSA]
+RewriteRule ^trendy-card/([^/]+)$ tarjeta/trendy-card.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-mis-tarjetas/([^/]+)$ tarjeta/buzz-mis-tarjetas.php?permalink=$1 [L,QSA] 
+RewriteRule ^soporte/([^/]+)$ tarjeta/soporte.php?permalink=$1 [L,QSA]
+RewriteRule ^buzz-redireccion/([^/]+)$ tarjeta/buzz-redireccion.php?permalink=$1 [L,QSA]
+
+RewriteRule ^register-empresarial/([^/]+)$ tarjeta/register-empresarial.php?permalink=$1 [L,QSA]
+RewriteRule ^([^/]+)/([^/]+)$ tarjeta/register-empresarial.php?permalink=$1&status=$2 [L,QSA]
+RewriteRule ^inicio https://www.buzzmexico.com// [L,QSA]
+RewriteRule ^hey-moba https://www.hola.buzz/hey_moba [L,QSA]
+
+RewriteRule ^(.*)$ tarjeta/profile.php?id=$1 [L]
+

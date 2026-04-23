@@ -1,0 +1,9 @@
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^agradecimiento=([^/]+)$ index.php?view=agradecimiento&agradecimiento=$1 [L,QSA]
+RewriteRule ^pagar=([^/]+)$ index.php?view=pagar&pagar=$1 [L,QSA]
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+RewriteRule ^(.*)producto/([^/]+)$ index.php?view=producto&p=$2 [L]

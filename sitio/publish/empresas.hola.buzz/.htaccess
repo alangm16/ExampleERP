@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Verificar si la solicitud no corresponde a un archivo existente
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^inicio/([^/]+)$ index.php?pagina=inicio&permalink=$1 [L,QSA]
+RewriteRule ^empresa/([^/]+)$ index.php?pagina=empresa&permalink=$1 [L,QSA]
+RewriteRule ^usuarios-empresariales/([^/]+)$ index.php?pagina=usuarios-empresariales&permalink=$1 [L,QSA]
+RewriteRule ^editar-usuario/([^/]+)$ index.php?pagina=editar-usuario&permalink=$1 [L,QSA]
+RewriteRule ^login/([^/]+)$ panel/login.php?permalink=$1 [L]

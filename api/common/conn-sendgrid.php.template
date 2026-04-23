@@ -1,0 +1,62 @@
+<?php
+
+include $_SERVER["DOCUMENT_ROOT"] . "/dev/polo/cleverpanel/api/common/sendgridlib/sendgrid-php.php";
+
+
+$SENDGRID_API_KEY = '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';
+
+//$sendgrid = new SendGrid(trim($SENDGRID_API_KEY), array('raise_exceptions' => false));
+$sendgrid = new SendGrid(trim($SENDGRID_API_KEY));
+$email = new SendGrid\Email();
+
+$sendgrid_template_bienvenida = "d-b607bee786c04d618b81d11d45092872";
+$sendgrid_template_recupera_password = "d-8bc4af3eca8b45fdb504fa9601d37143";
+
+
+/*class MailError 
+{
+	
+	function __construct()
+	{
+	}
+
+	function send($mensaje, $enviar_a){
+		$SENDGRID_API_KEY = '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';
+		$sendgrid = new SendGrid(trim($SENDGRID_API_KEY));
+		$email = new SendGrid\Email();
+
+		$email->addTo("polo.ruiz.theone@gmail.com");
+		$email->setFrom('norepla@example.mx');
+		$email->setSubject('Asunto');
+		$email->setText('Texto plano');
+		$email->setHtml('<strong>Texto en HTML<strong>');
+		$sendgrid->send($email);
+	}
+	
+}
+
+$mailerror = new MailError();
+//Enviar correo en texto plano o HTML
+/*
+$email->addTo("polo.ruiz.theone@gmail.com");
+$email->setFrom('norepla@example.mx');
+$email->setSubject('Asunto');
+$email->setText('Texto plano');
+$email->setHtml('<strong>Texto en HTML<strong>');
+$sendgrid->send($email);
+*/
+
+
+//Enviar correo desde un template
+/*
+$TEMPLATE_ID = '<id del template>'
+$email->addTo("polo.ruiz.theone@gmail.com");
+$email->setFrom('norepla@example.mx');
+$email->setSubject('Asunto');
+$email->setText('Texto plano');
+$email->setHtml('<strong>Texto en HTML<strong>');
+$email->setTemplateId($TEMPLATE_ID);
+$sendgrid->send($email);
+*/
+
+?>

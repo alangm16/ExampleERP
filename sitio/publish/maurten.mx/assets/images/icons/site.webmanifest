@@ -1,0 +1,14 @@
+{
+    "name": "Maurten México",
+    "short_name": "Maurten",
+    "icons": [
+        {
+            "src": "../favicon-maurten.ico",
+            "sizes": "any",
+            "type": "image/x-icon"
+        }
+    ],
+    "theme_color": "#cc9966",
+    "background_color": "#ffffff",
+    "display": "standalone"
+}

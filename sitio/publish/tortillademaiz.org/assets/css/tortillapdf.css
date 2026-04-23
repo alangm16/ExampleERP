@@ -1,0 +1,38 @@
+.tortilla_titulo {
+  font-family: 'Lato';
+font-style: normal;
+font-weight: 900;
+font-size: 12px;
+line-height: 14px;
+text-transform: uppercase;
+}
+
+.autor {
+  font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 14px;
+}
+
+p {
+  font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 16px;
+text-align: justify;
+}
+
+p > strong {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  font-size: 13px;
+  line-height: 16px;
+  text-align: justify;
+}
+
+a {
+  color: #CA125E;
+}

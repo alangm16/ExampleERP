@@ -1,0 +1,92 @@
+/* ROOT */
+:root {
+    --primary-color: #fcca03;
+}
+
+/* GENERALES */
+.d-flex {
+    display: flex;
+}
+.flex-column {
+    flex-direction: column;
+}
+.swal2-popup {
+    font-size: 1.6rem !important;
+}
+.text-dark {
+    color: #000000 !important;
+}
+
+/* RADIO INLINE CUSTOM */
+.custom-radio input[type=radio] {
+    margin: 0 !important;
+}
+
+.custom-radio.radio-inline {
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+}
+
+.custom-radio.radio-inline .checkbox, .radio {
+    margin-top: 0;
+    margin-bottom: 0;
+    display: flex !important;
+    align-items: center;
+}
+
+.custom-radio.radio-inline .radio {
+    margin-right: 2rem;
+}
+
+.custom-radio.radio-inline label {
+    margin-bottom: 0;
+}
+
+.custom-radio.radio-inline .radio-column .checkbox+.checkbox, .radio+.radio {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.custom-radio .radio > input:checked ~ span {
+    background-color: var(--primary-color);
+}
+
+.custom-radio .radio > input:checked ~ span {
+    -webkit-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    background-color: none;
+}
+.custom-radio.radio-inline .radio span {
+    margin-right: 0.75rem;
+}
+.custom-radio .radio > span {
+    background-color: #EBEDF3;
+    border: 1px solid transparent;
+}
+.custom-radio .radio > span {
+    height: 18px;
+    width: 18px;
+}
+.custom-radio .radio > span {
+    border-radius: 50%;
+    background-color: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+
+.custom-radio .radio > input {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+    margin-left: 0 !important;
+}

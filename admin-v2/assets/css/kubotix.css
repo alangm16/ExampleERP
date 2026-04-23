@@ -1,0 +1,278 @@
+/* Generales */
+
+strong:hover {
+	all: unset;
+    text-decoration: none;
+	font-weight: 600;
+}
+
+tr.odd td{
+	vertical-align: middle;
+}
+
+tr.odd-vertical-top td{
+	vertical-align: text-top !important;
+}
+
+.dz-remove{
+	font-size: 1em !important;
+}
+
+.border-danger{
+	border-color: red;
+}
+
+.border-success{
+	border-color: rgb(12, 89, 14);
+}
+
+.tabla-productos-vm-hl th{
+	text-align: left;
+}
+
+.tabla-productos-vm-hl tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.form-group .select2
+{
+	width: 100%!important;
+}
+
+.link-open-modal {
+	cursor: pointer;
+}
+
+/* Estilos wizard */
+.dropzone .dz-preview .dz-error-message {
+    position: absolute;
+    top: -5px;
+	left: -10px
+}
+.wizard-icon {
+	background-color: #E1F0FF !important;
+}
+.wizard-number {
+	color:#3699FF !important;
+
+}
+.wizard-check {
+	color:#3699FF !important;
+}
+.wizard-step{
+	margin-bottom: 0px!important;
+}
+/* End estilos wizard */
+
+/*Carga masiva de productos */
+.success-row:hover{
+	background-color: #D1FAAF;
+}
+.warning-row:hover{
+	background-color: #FAE3AF;
+}
+.danger-row:hover{
+	background-color: #FCDCDC;
+}
+.fixed-row:hover{
+	background-color: #A8D4FF;
+}
+.discarded-row:hover{
+	background-color: #D1FAAF;
+}
+
+
+/*Tablas de entrada y salida de mercancía (ejecución de operación) */
+#tabla-productos-entrada th{
+	text-align: left;
+}
+#tabla-productos-entrada tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+/* Vistas de tablas generales de órdenes de entrada y salida*/
+.btn-detalle-orden{
+	display: block;
+	margin: 0 auto;
+}
+
+/* Botón de selección de unidades */
+
+.btn-selector {
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	color: #ffffff;
+	padding-left: 6px;
+	padding-top: 1px;
+	border-radius: 5px;
+	cursor: pointer;
+	user-select: none; 
+	transition: 0.2s;
+}
+
+/* Contador de unidades seleccionadas */
+
+.selector_unidades {
+	position: relative;
+	top: 5px;
+	user-select: none; 
+}
+
+/* Contenedor de selector de unidades y coste */
+
+.cont_selector {
+	width: 100%;
+	user-select: none; 
+}
+
+
+/* ** *** Switch descuento ejecutar entrada y salida de mercancía *** ** */
+.switch.switch-primary.switch-doble-primary:not(.switch-outline) input:empty ~ span:before
+{
+	background-color: #007be0 !important;
+}
+
+
+
+/* ***Date pickers y más *** */
+.unavailable-month {
+	background-color: #e6e6e6 !important;
+}
+
+/* Expansiones de filas de tablas y acordeones */
+.fila_tabla_detalles {
+	cursor: pointer;
+}
+
+/* Cambiar color de los mensajes de error en los formularios de vuetify */
+.v-messages__message 
+{
+	color: red !important; /* Cambia este valor al color que prefieras */
+}
+/* Componente V-autocomplete de Vuetify */
+ 
+.v-label{
+    left: 0px;
+    right: auto;
+    position: absolute;
+    font-size: 10px;
+}
+.v-select.v-text-field:not(.v-text-field--single-line) input {
+    font-size: 12px;
+    font-weight: 500;
+}
+.theme--light.v-text-field--outlined:not(.v-input--is-focused):not(.v-input--has-state)>.v-input__control>.v-input__slot fieldset {
+	color: #000000;
+}
+.v-input.v-autocomplete_header.v-input--hide-details.v-input--dense.theme--light.v-text-field.v-text-field--is-booted.v-text-field--enclosed.v-text-field--outlined.v-select.v-autocomplete {
+    height: 30.8px;
+	width: 330px;
+	background-color: #e9ecef; 
+	font-weight: 900;
+}
+.v-input.v-autocomplete_modal.v-input--hide-details.v-input--dense.theme--light.v-text-field.v-text-field--is-booted.v-text-field--enclosed.v-text-field--outlined.v-select.v-autocomplete {
+    height: 35.58px;
+	width: 500px;
+	background-color: #ffffff; 
+	font-weight: 800;
+}
+/* fieldset {
+	border: 10px;
+	height: 32px;
+}
+.v-text-field--outlined.v-input fieldset {
+    border: 10px ;
+}
+.v-text-field--outlined fieldset {
+    border: 0px solid;
+}
+*/
+.v-text-field--outlined.v-input--dense .v-label {
+    top: 6px;
+}
+.v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-inner, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-outer, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-inner, .v-text-field--enclosed.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-outer, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-inner, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__append-outer, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-inner, .v-text-field--full-width.v-input--dense:not(.v-text-field--solo).v-text-field--outlined .v-input__prepend-outer {
+    margin-top: 4px;
+}
+.v-autocomplete_header.v-input__control.v-input__slot {
+	width: 100%;
+	height: 50%;
+}
+.v-autocomplete_header.v-input--outlined .v-input__control {
+	border: none; 
+}
+/* .v-text-field.v-text-field--enclosed {
+    border: 1px solid #e9ecef;
+} */
+/* .v-autocomplete_modal .v-label.theme--light {
+    color: #3F4254;
+	font-weight: normal;
+}
+.v-menu__content.theme--light.v-menu__content--fixed.menuable__content__active.v-autocomplete__content{
+	max-height: 304px; 
+	min-width: 214px; 
+	top: 223px; 
+	left: 415px; 
+	transform-origin: left top;
+}
+.v-autocomplete_header label.v-label.v-label--active.theme--light{
+    left: 0px;
+    right: auto;
+    position: absolute;
+    font-size: 15px;
+	color: rgba(0,0,0,.6) !important;
+}  */
+/* Autocomplete */
+.v-autocomplete_modal label.v-label.v-label--active.theme--light {
+    position: absolute;
+    top: 10px;    
+    transform: translate(0%, -60%);
+    font-size: 11px;	
+    color: #53a0e4 !important;
+    display: flex;    
+}
+/* Modal para impuestos en productos */
+.v-autocomplete_modal_impuestos label.v-label.v-label--active.theme--light {
+    position: absolute;
+    top: 10px;    
+    transform: translate(0%, -60%);
+    font-size: 11px;	
+    color: #53a0e4 !important;
+    display: flex;    
+}
+/* vuetify end*/ 
+
+/* Estilos para animaciones de transición */
+/* Estilos para transition-group */
+/* Clases para el nombre de transición 'transicion_desvanecer' */
+.transicion_desvanecer-enter-active, .transicion_desvanecer-leave-active {
+	transition: all 0.5s ease;
+}
+.transicion_desvanecer-enter, .transicion_desvanecer-leave-to /* .transicion_desvanecer-leave-active en versiones anteriores de Vue */ {
+	opacity: 0;
+	transform: translateY(30px); /* Desplazamiento hacia abajo en la animación */
+}
+.transicion_desvanecer-move {
+	transition: transform 0.5s;
+}
+.transicion_desvanecer-item {
+	list-style: none;
+	margin-bottom: 10px;
+	padding: 10px;
+	background-color: lightblue;
+	border-radius: 5px;
+}
+/* Estilos para transition */
+/* Clases para el nombre de transición 'transicion_fade' */
+.transicion_fade-enter-active, .transicion_fade-leave-active {
+	transition: opacity .5s;
+}
+.transicion_fade-enter, .transicion_fade-leave-to {
+	opacity: 0;
+}

@@ -1,0 +1,63 @@
+#container-panel-btn-float {
+    position: fixed;
+    bottom: 60px;
+    right: 24px;
+    z-index: 99999;
+}
+
+#container-panel-btn-float > button {
+    background-color: rgb(117, 170, 255);
+    border-color: rgb(117, 170, 255);
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    transition: color .15s
+}
+
+#container-panel-btn-float > button:hover {
+    color: #fff;
+    background-color: rgb(92, 154, 253);
+    border-color: rgb(92, 154, 253);
+}
+
+#container-panel-btn-float i {
+    font-size: 25px;
+}
+
+#modal-primer-inicio-sesion .list-style-romman {
+    list-style-type: upper-roman;
+    padding-left: 1rem !important;
+}
+
+#modal-primer-inicio-sesion .list-style-romman > li {
+    margin-bottom: 1rem;
+}
+
+#modal-primer-inicio-sesion .list-style-romman > li::marker {
+    font-weight: bolder;
+}
+
+#modal-primer-inicio-sesion p {
+    text-align: justify;
+    margin-bottom: 0;
+}
+
+#modal-primer-inicio-sesion .list-style-letter {
+    list-style-type: lower-latin;
+}
+
+#modal-primer-inicio-sesion span {
+    display: block;
+    font-weight: bolder;
+}
+
+label {
+    margin-top: 0px;
+}
+
+.img-panel-sesion {
+    object-fit: cover
+}

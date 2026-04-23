@@ -1,0 +1,7 @@
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)producto/([^/]+)$ index.php?view=producto&p=$2 [L]
+RewriteRule ^carrito$ index.php?view=checkout&step=carrito [L,QSA]
+RewriteRule ^pagar$ index.php?view=checkout&step=pagar [L,QSA]
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]

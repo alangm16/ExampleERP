@@ -1,0 +1,572 @@
+Uri: https://fonts.googleapis.com/css?family=Lato:400,700|Montserrat:400,700
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\css-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Lato:400,700|Montserrat:400,700|Roboto+Slab:400|Roboto:900,700
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh6UVSwiPHA.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\lato\v24\S6u9w4BMUTPHh6UVSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wWw.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\lato\v24\S6uyw4BMUTPHjx4wWw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v26/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aX8.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\montserrat\v26\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/montserrat/v26/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w5aX8.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\montserrat\v26\JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w5aX8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc9.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\roboto\v30\KFOlCnqEu92Fr1MmWUlfBBc9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfBBc9.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\roboto\v30\KFOlCnqEu92Fr1MmYUtfBBc9.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\s\robotoslab\v34\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://www.webfulcreations.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\cdn-cgi\scripts\5c5dd728\cloudflare-static\email-decode.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\cdn-cgi\scripts\7d0fa10a\cloudflare-static\rocket-loader.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/404.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\404.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/about-us.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\about-us.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/admission.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\admission.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/blog1.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\blog1.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/boxed.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\boxed.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/cart.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\cart.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/checkout.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\checkout.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/contact.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\contact.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/courses.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\courses.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/css/animate.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\css\animate.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/css/font-awesome.min.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\css\font-awesome.min.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/css/foundation.min.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\css\foundation.min.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/css/lightbox.min.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\css\lightbox.min.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/css/owl.carousel.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\css\owl.carousel.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/events.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\events.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/faq.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\faq.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.eot?
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.eot?v=4.6.3
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.svg?v=4.6.3
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont.svg
+Content Type: image/svg+xml
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.ttf?v=4.6.3
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont.ttf
+Content Type: font/ttf
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.woff2?v=4.6.3
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont.woff2
+Content Type: font/woff2
+
+Uri: https://www.webfulcreations.com/envato/webful_education/fonts/fontawesome-webfont.woff?v=4.6.3
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\fonts\fontawesome-webfont.woff
+Content Type: font/woff
+
+Uri: https://www.webfulcreations.com/envato/webful_education/gallery.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\gallery.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/header-style2.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\header-style2.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/close.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\close.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/favicon.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\favicon.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/admission.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\admission.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/author.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\author.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/blog1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\blog1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/blog2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\blog2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/blog3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\blog3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/blogthumb.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\blogthumb.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/bodybg.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\bodybg.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/businesswoman.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\businesswoman.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/callgirl.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\callgirl.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/courses.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\courses.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/education_bg.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\education_bg.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/eventsbgbk.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\eventsbgbk.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/event_thumb.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\event_thumb.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/faculty.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\faculty.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/first_testimonial.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\first_testimonial.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/first_testimonial2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\first_testimonial2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery10.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery10.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery11.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery11.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery12.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery12.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery4.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery4.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery5.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery5.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery6.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery6.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery7.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery7.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery8.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery8.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/gallery9.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\gallery9.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/graphiccourse.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\graphiccourse.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/logo.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\logo.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/mange_1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\mange_1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/mange_2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\mange_2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/mange_3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\mange_3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/our_staff1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\our_staff1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner4.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner4.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner5.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner5.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/partner6.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\partner6.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/phpcourse.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\phpcourse.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/print.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\print.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/product1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\product1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/product2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\product2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/product3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\product3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/product4.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\product4.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/slide1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\slide1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/slide2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\slide2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/slide3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\slide3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/staff_1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\staff_1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/staff_2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\staff_2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/staff_3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\staff_3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/teacher1.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\teacher1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/teacher2.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\teacher2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/teacher3.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\teacher3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/teacher4.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\teacher4.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/teacher5.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\teacher5.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/title-bg.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\title-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/help/web.jpg
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\help\web.jpg
+Content Type: image/jpeg
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/loading.gif
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\loading.gif
+Content Type: image/gif
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/logo.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\logo.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/next.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\next.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/images/prev.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\images\prev.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/index.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\index.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/index2.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\index2.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/js/foundation.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\js\foundation.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/js/jquery.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\js\jquery.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/js/lightbox.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\js\lightbox.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/js/owl.carousel.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\js\owl.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/js/webful.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\js\webful.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/coloredbg.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\coloredbg.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/gridtile.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\gridtile.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/gridtile_3x3.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\gridtile_3x3.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/gridtile_3x3_white.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\gridtile_3x3_white.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/gridtile_white.png
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\gridtile_white.png
+Content Type: image/png
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/assets/loader.gif
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\assets\loader.gif
+Content Type: image/gif
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/css/closedhand.cur
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\css\closedhand.cur
+Content Type: 
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/css/layers.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\css\layers.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/css/navigation.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\css\navigation.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/css/openhand.cur
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\css\openhand.cur
+Content Type: 
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/css/settings.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\css\settings.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/fonts/revicons/revicons.eot?5510888
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\fonts\revicons\revicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/fonts/revicons/revicons.svg?5510888
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\fonts\revicons\revicons.svg
+Content Type: image/svg+xml
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/fonts/revicons/revicons.ttf?5510888
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\fonts\revicons\revicons.ttf
+Content Type: font/ttf
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/fonts/revicons/revicons.woff?5510888
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\fonts\revicons\revicons.woff
+Content Type: font/woff
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.actions.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.actions.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.carousel.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.kenburn.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.kenburn.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.layeranimation.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.layeranimation.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.migration.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.migration.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.navigation.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.navigation.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.parallax.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.parallax.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.slideanims.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.slideanims.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/extensions/revolution.extension.video.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\extensions\revolution.extension.video.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/jquery.themepunch.revolution.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\jquery.themepunch.revolution.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/lib/revolution/js/jquery.themepunch.tools.min.js
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\lib\revolution\js\jquery.themepunch.tools.min.js
+Content Type: application/javascript
+
+Uri: https://www.webfulcreations.com/envato/webful_education/our-staff.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\our-staff.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/price-list.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\price-list.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/shop.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\shop.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/single-course.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\single-course.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/single-event.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\single-event.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/single-post.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\single-post.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/single-product.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\single-product.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/single-teacher.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\single-teacher.html
+Content Type: text/html
+
+Uri: https://www.webfulcreations.com/envato/webful_education/style.css
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\style.css
+Content Type: text/css
+
+Uri: https://www.webfulcreations.com/envato/webful_education/testimonials.html
+File Name: C:\Users\satur\Desktop\Clever Stuff\sites\www.webfulcreations.com\envato\webful_education\testimonials.html
+Content Type: text/html
+

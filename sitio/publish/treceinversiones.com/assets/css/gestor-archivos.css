@@ -1,0 +1,56 @@
+/* gestor-archivos */
+.ga-content1-table-title {
+    background-color: #F2F2F2; 
+    border-radius: 18px 18px 0px 0px;
+}
+
+.ga-content2-table-title {
+    background-color: #B79F5B; 
+    border-radius: 18px;
+}
+
+.ga-table-title {
+    color: #ffffff; 
+    padding-top: 16px; 
+    padding-bottom: 16px; 
+    padding-left: 14px;
+}
+
+table.ga-table-custom {
+    text-align: center;
+    background-color: #F2F2F2;
+    border: none;
+    margin-top: 0px !important;
+}
+
+table.ga-table-custom tr:nth-child(odd) {
+    background-color: #F2F2F2;
+}
+
+table.ga-table-custom td {  
+    border: none;
+}
+
+table.ga-table-custom th {  
+    border: none;
+}
+
+.ga-general-content-table .page-link{
+    background-color: #F7F7F9;
+    border-color: #F7F7F9;
+    font-family: Poppins Medium;
+    color: #B79F5B;
+    border-radius: 6px;
+}
+
+.ga-general-content-table .page-item.disabled .page-link {
+    background-color: #F7F7F9;
+    border-color: #F7F7F9;
+    color: #000000;
+}
+
+.ga-general-content-table .page-item.active .page-link {
+    background-color: #B79F5B;
+    border-color: #B79F5B;
+    color: #ffffff;
+}

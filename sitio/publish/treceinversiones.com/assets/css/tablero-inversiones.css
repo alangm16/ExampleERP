@@ -1,0 +1,128 @@
+/* tablero-inversiones */
+
+#container-panel #content-tablero-inversiones .explore-projects-item, #container-panel #content-tablero-inversiones .explore-projects-content.ti-sec-dis-epc {
+    background-color: #F7F7F9;
+    border-radius: 25px;
+    border: none;
+}
+
+.ti-sec-dis-title {
+    margin-bottom: 27px;
+    font-size: 22px;
+    text-align: center;
+    color: #B79F5B;
+}
+
+.ti-sec-dis-numbers {
+    padding-left: calc((100% - 228.4px) / 2); 
+    padding-right: calc((100% - 228.4px) / 2);
+}
+
+.ti-sec-dis-numbers ul {
+    list-style-type: disc; 
+    padding-left: 16px;
+}
+
+.ti-sec-dis-numbers ul li::marker {
+    color: #b79f5b;
+}
+
+.ti-sec-dis-numbers p {
+    color: #000000;
+    font-size: 17px;
+}
+
+.explore-projects-item .explore-projects-content .projects-range .projects-range-content.ti-sec-dis-proRangeCont ul li {
+    font-size: 16px;
+    font-weight: bold;
+    color: #B79F5B;
+}
+
+.progress.ti-sec-dis-progress {
+    background-color: #B79F5B;
+    height: 6px;
+}
+
+.progress-bar.ti-sec-dis-progressBar {
+    background-color: #000000;
+}
+
+.ti-sec-dis-numbers p.ti-sec-dis-numbers-tb {
+    font-weight: bold;
+}
+
+.ti-sec-dis-proRange {
+    padding-left: 13%;
+    padding-right: 13%;
+}
+
+.ti-sec-dis-proRangeCont {
+    background-color: #ECECEC;
+    padding: 22px 12px 22px 12px;
+    border-radius: 20px;
+}
+
+.ti-grafica-pastel {
+    position: relative;
+    height: 100%;
+    width:100%;
+    background-color: #F7F7F9;
+    border-radius: 25px;
+}
+
+.ti-proyAnual-grafica {
+    position: relative;
+
+    width: 100%;
+    padding-top: 75px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 75px; 
+    background-color: #F2F2F2;
+}
+
+.ti-proyAnual-grafica .ti-proyAnual-grafica-line {
+    height: 100%;
+}
+
+.ti-proyAnual-grafica .ti-proyAnual-grafica-line .ti-proyAnual-grafica-lineg {
+    aspect-ratio: 16/9;
+}
+
+.ti-resumen-content {
+    background-color: #F2F2F2;
+}
+
+#container-panel .faq-design-area .faq-tab-btn .nav li a.active.ti-navLink {
+    background-color: #F2F2F2;
+}
+
+.faq-design-area .faq-tab-btn .nav li a.active.ti-navLink::before {
+    display: none;
+}
+
+#container-panel #content-tablero-inversiones #resumen-inversion .ti-resumen-text li {
+    color: #000000 !important;
+}
+
+#container-panel #content-tablero-inversiones #resumen-inversion .symbol.ti-resumen-text {
+    color: #000000 !important;
+}
+
+.ti-resumen-text {
+    color: #000000 !important;
+}
+
+#container-panel #content-tablero-inversiones #resumen-inversion ul.ti-resumen-text li:first-child {
+    font-weight: bold;
+}
+
+#container-panel #content-tablero-inversiones #resumen-inversion ul.ti-resumen-text li:last-child {
+    font-weight: normal;
+}
+
+.ti-resumen-linea {
+    border-width: 3px !important;
+    border-color: #000000;
+    border-bottom: solid;
+}

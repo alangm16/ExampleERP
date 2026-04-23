@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://cicatriz.mx/sitemap.xml
+
+# Disallow admin areas
+Disallow: /functions/
+
+# Allow specific directories
+Allow: /assets/
+Allow: /modules/
+Allow: /00_Cicatriz/
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

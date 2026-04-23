@@ -1,0 +1,27 @@
+@font-face {
+  font-family: 'balginRegular';
+  src: url(./assets/css/fonts/balgin/Balgin Regular Condensed.ttf);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'balginRegular', -webkit-pictograph;
+}
+
+
+.btn-primary, .btn-secondary, button, input[type=button], input[type=submit], .wp-block-button .wp-block-button__link {
+  font-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+}
+
+@font-face {
+  font-family: now-regular;
+  src: url(./fonts/now.regular.otf);
+}
+@font-face {
+  font-family: now-thin;
+  src: url(./fonts/now.thin.otf);
+}
+@font-face {
+  font-family: now-bold;
+  src: url(./fonts/now.bold.otf);
+}

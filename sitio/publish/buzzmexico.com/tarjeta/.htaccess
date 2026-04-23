@@ -1,0 +1,10 @@
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^card/([^/]+)$ card.php?id=$1 [L,QSA]
+
+RewriteRule ^profile/([^/]+)$ profile.php?id=$1 [L,QSA]
+
+
+

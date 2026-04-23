@@ -1,0 +1,150 @@
+/* Generales */
+
+strong:hover {
+	all: unset;
+    text-decoration: none;
+	font-weight: 600;
+}
+
+tr.odd td{
+	vertical-align: middle;
+}
+
+tr.odd-vertical-top td{
+	vertical-align: text-top !important;
+}
+
+.dz-remove{
+	font-size: 1em !important;
+}
+
+.border-danger{
+	border-color: red;
+}
+
+.border-success{
+	border-color: rgb(12, 89, 14);
+}
+
+.tabla-productos-vm-hl th{
+	text-align: left;
+}
+
+.tabla-productos-vm-hl tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+.form-group .select2
+{
+	width: 100%!important;
+}
+
+.link-open-modal {
+	cursor: pointer;
+}
+
+.btn i {
+	padding-right: 0!important;
+}
+/* Estilos wizard */
+.dropzone .dz-preview .dz-error-message {
+    position: absolute;
+    top: -5px;
+	left: -10px
+}
+.wizard-icon {
+	background-color: #E1F0FF !important;
+}
+.wizard-number {
+	color:#3699FF !important;
+
+}
+.wizard-check {
+	color:#3699FF !important;
+}
+.wizard-step{
+	margin-bottom: 0px!important;
+}
+/* End estilos wizard */
+
+/*Carga masiva de productos */
+.success-row:hover{
+	background-color: #D1FAAF;
+}
+.warning-row:hover{
+	background-color: #FAE3AF;
+}
+.danger-row:hover{
+	background-color: #FCDCDC;
+}
+.fixed-row:hover{
+	background-color: #A8D4FF;
+}
+.discarded-row:hover{
+	background-color: #D1FAAF;
+}
+
+
+/*Tablas de entrada y salida de mercancía (ejecución de operación) */
+#tabla-productos-entrada th{
+	text-align: left;
+}
+#tabla-productos-entrada tr td {
+	text-align: left;
+	vertical-align: middle;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+/* Vistas de tablas generales de órdenes de entrada y salida*/
+.btn-detalle-orden{
+	display: block;
+	margin: 0 auto;
+}
+
+/* Botón de selección de unidades */
+
+.btn-selector {
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	color: #ffffff;
+	padding-left: 6px;
+	padding-top: 1px;
+	border-radius: 5px;
+	cursor: pointer;
+	user-select: none; 
+	transition: 0.2s;
+}
+
+/* Contador de unidades seleccionadas */
+
+.selector_unidades {
+	position: relative;
+	top: 5px;
+	user-select: none; 
+}
+
+/* Contenedor de selector de unidades y coste */
+
+.cont_selector {
+	width: 100%;
+	user-select: none; 
+}
+
+
+/* ** *** Switch descuento ejecutar entrada y salida de mercancía *** ** */
+.switch.switch-primary.switch-doble-primary:not(.switch-outline) input:empty ~ span:before
+{
+	background-color: #007be0 !important;
+}
+
+
+
+/* ***Date pickers y más *** */
+.unavailable-month {
+	background-color: #e6e6e6 !important;
+}

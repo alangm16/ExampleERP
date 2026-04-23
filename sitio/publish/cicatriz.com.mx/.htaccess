@@ -1,0 +1,15 @@
+# Configuración para archivos de video
+<FilesMatch "\.(mp4|webm|ogg|mov|avi|mkv|flv|wmv)$">
+    Header set Accept-Ranges bytes
+    Header set Cache-Control "public, max-age=31536000, immutable"
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
+    Header set Access-Control-Allow-Headers "Range, Content-Range, Content-Length"
+</FilesMatch>
+
+# Reglas de reescritura de URL
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)articulos/([^/]+)$ index.php?view=articulo&permalink=$2 [L]
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]

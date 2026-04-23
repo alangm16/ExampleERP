@@ -1,0 +1,184 @@
+/* Estilos de botones <, >, hoy, mes, semana y día */
+.fc-prev-button,.fc-next-button,.fc-today-button,.fc-agendaDay-button,.fc-agendaWeek-button,.fc-month-button
+{
+    color: #fff !important;
+    border: none;
+    font-size: 0.7em;
+    cursor: pointer;
+}
+
+.fc-agendaDay-button, .fc-agendaWeek-button, .fc-month-button
+{
+    background-color: #2C3E50 !important;
+}
+
+.fc-agendaDay-button, .fc-agendaWeek-button
+{
+    margin-left: 0px!important;
+}
+
+.fc-prev-button, .fc-next-button
+{
+    background-color: #2C3E50 !important;
+}
+
+.fc-prev-button, .fc-prev-button, .fc-agendaDay-button, .fc-agendaWeek-button, .fc-month-button
+{
+    border-radius:0px !important;
+}
+
+.fc-prev-button, .fc-prev-button, .fc-month-button
+{
+    border-top-left-radius: 5px !important;
+    border-bottom-left-radius: 5px !important;
+}
+
+.fc-next-button, .fc-agendaDay-button
+{
+    border-top-right-radius: 5px !important;
+    border-bottom-right-radius: 5px !important;
+}
+
+.fc-today-button
+{
+    background-color: #76828E !important;
+    border-radius: 4px;
+}
+
+
+.fc-agendaDay-button.fc-state-active, .fc-agendaWeek-button.fc-state-active, .fc-month-button.fc-state-active
+{
+    background-color: #1A2530 !important;
+}
+
+.fc-prev-button:hover, .fc-next-button:hover, .fc-today-button:hover, .fc-agendaDay-button:hover, .fc-agendaWeek-button:hover, .fc-month-button:hover{
+    filter: brightness(140%);
+}
+
+.fc-agendaDay-button[disabled], .fc-agendaWeek-button[disabled], .fc-month-button[disabled]
+{
+    background-color: #2C3E50 !important;
+}
+.fc-prev-button[disabled], .fc-next-button[disabled]
+{
+    background-color: #2C3E50 !important;
+}
+
+.fc-state-default
+{
+    all:unset;
+}
+
+.fc-right button
+{
+    display: inline-block !important;
+    margin-right: 0px!important;
+}
+
+.fc-center h2::first-letter {
+    text-transform: capitalize;
+}
+
+.fc-event {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.fc-time {
+    list-style-type: circle;
+    color:black;
+    font-weight:100 !important;
+}
+.fc-title {
+    color:black;
+    font-weight: 700;
+}
+
+.fc-event .fc-time:before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    margin-right: 2px;
+    background-color: rgb(55, 136, 216) !important;
+    vertical-align: middle;
+}
+
+.fc-widget-header{
+    background-color: white!important;
+}
+
+/*** ** * Elementos modal de eventos * ** ***/
+input[type="text"] {
+    all: unset;
+  }
+
+.text-span-form-reservacion
+{
+    text-align: right !important;
+    color: #8E959B !important; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.border-radius-15
+{
+    border-radius: 15px!important;
+}
+
+.modal-buttons
+{
+    color: white !important;
+    border-radius: 8px;
+    border:none;
+}
+
+.modal-buttons:hover
+{
+    filter: brightness(125%);
+}
+
+.input-form-reservacion
+{
+    color: #8E959B !important;
+    border: 2px;
+    border-color: #8E959B;
+    border-radius: 6px!important;
+}
+
+.bg-blue-light
+{
+    background-color: #71b6f9;
+}
+
+.bg-red-light
+{
+    background-color: #F97171;
+}
+
+.text-montserrat{
+    font-family: Montserrat;
+}
+
+@media only screen and (max-width: 767px)
+{
+    .text-montserrat
+    {
+        font-size: 0.7em!important;
+    }
+}
+
+@media only screen and (min-width: 768px)
+{
+    .text-montserrat
+    {
+        font-weight: 900!important;
+    }
+}

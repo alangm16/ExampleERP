@@ -1,0 +1,21 @@
+#icon-check.custom {
+    top: -50px;
+}
+
+.Redes {
+    border: 3px solid #75aaff !important;
+    cursor: pointer;
+}
+
+.Redes h3 {
+    font-family: Montserrat !important;
+    font-size: 21px !important;
+    font-weight: bold !important;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.table>:not(:first-child) {
+    border-top: none !important;
+}

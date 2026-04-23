@@ -1,0 +1,72 @@
+.bg-top{
+        background-color: #996AF6;
+    }
+
+a.color-a-white{
+        color: #ffffff;
+        
+    }
+a:hover.color-a{
+        color: #e0dada;
+    }
+a.color-a-lilac{
+        color: #996AF6;
+    }
+.bg-button{
+        background-color: #996AF6;
+    }
+.btn-primary{
+        background-color: #996AF6!important;
+        border: 0px !important;
+    }
+
+ul li.margen{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 20px;
+}
+.margen a{
+    color: rgb(105, 105, 105);
+}
+.icon-color{
+    color: #e0d2fc;
+}
+.tab-content>.tab-pane{
+        display: block !important;
+}
+.form-control-alternative{
+        border: 1px solid #7a78784a !important;
+}
+.table-striped tbody tr:nth-of-type(odd){
+        background-color: #DFCFE0 !important;
+}
+.select2-container .select2-selection--single{
+        height: 44px !important;
+}
+.select2-container--default .select2-selection--single{
+        border: 1px solid #4444444a !important;
+        border-radius: .375rem !important;
+        box-shadow: 0 1px 3px rgba(50, 50, 93, .15), 0 1px 0 rgba(0, 0, 0, .02) !important;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered{
+        padding-top: 7px !important;
+        color: #8898aa !important;
+}
+.select2-container--default.select2-container--focus .select2-selection--multiple{
+        border: 1px solid #4444444a !important;
+}
+.select2-container .select2-search--inline .select2-search__field{
+        margin-top: 11px !important;
+        margin-bottom: 10px !important;
+}
+input[type=file]{
+        background-color: #fff;
+        width: 100%;
+}
+#input-foto,#input-carta-prec,#input-cv{
+        display: none;
+}
+
+.file-box{
+        cursor: pointer !important;
+}

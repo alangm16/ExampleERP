@@ -1,0 +1,86 @@
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 17px;
+    z-index: 999;
+    opacity: 1;
+    visibility: visible;
+}
+
+.whatsapp-fixed-a {
+    display: block;
+    height: 60px;
+    width: 60px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 30px;
+    -webkit-box-shadow: 3px 3px 12px 1px rgb(33 33 33 / 58%);
+    -moz-box-shadow: 3px 3px 12px 1px rgba(33,33,33,0.58);
+    box-shadow: 3px 3px 12px 1px rgb(33 33 33 / 58%);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-size: 35px;
+    color: #ffffff;
+    background: #17a943;
+}
+
+.whatsapp-fixed-a:hover, .whatsapp-fixed-a:focus{
+    color: white;
+}
+
+.zoomImg{
+    display: none !important;
+}
+
+.slick-slide img {
+    max-width: none;
+    width: 75%;
+    margin: auto;
+}
+
+.about-us-brief-title{
+	text-align:  center;
+}
+
+.header-area--default--transparent {
+    border-bottom: 5px solid #e51b23;
+    background-color: white;
+    height: 105px;
+}
+
+.about-us-brief-title:after {
+    height: 3px;
+    background-color: #e51b23;
+    margin-left: 30%;
+}
+
+.header-sticky.is-sticky {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    -webkit-transition: .3s;
+    transition: .3s;
+    -webkit-animation: 700ms ease-in-out 0s normal none 1 running fadeInDown;
+    animation: 700ms ease-in-out 0s normal none 1 running fadeInDown;
+    -webkit-box-shadow: 1px 1px 1px rgb(0 0 0 / 20%);
+    box-shadow: 1px 1px 1px rgb(0 0 0 / 20%);
+    border-bottom: 5px solid #e51b23;
+    height: 90px;
+}
+
+.header-info-wrapper--alt-style .header-navigation-wrapper {
+    -webkit-flex-basis: 60%;
+    -ms-flex-preferred-size: 60%;
+    flex-basis: 60%;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    padding-left: 10rem;
+}
+
+.header-sticky.is-sticky .header-navigation-wrapper {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    padding-left: 10rem;
+}

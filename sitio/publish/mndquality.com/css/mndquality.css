@@ -1,0 +1,241 @@
+.top-cart-number::before, #page-menu-wrap, .page-menu-nav, .control-solid .flex-control-nav li:hover a, .control-solid .flex-control-nav li a.flex-active, .grid-filter li.activeFilter a, .grid-filter.style-4 li.activeFilter a::after, .grid-shuffle:hover, .entry-link:hover, .button, .button.button-dark:hover, .button.button-3d:hover, .fbox-icon i, .fbox-icon img, .fbox-effect.fbox-dark .fbox-icon i:hover, .fbox-effect.fbox-dark:hover .fbox-icon i, .fbox-border.fbox-effect.fbox-dark .fbox-icon i::after, .i-rounded:hover, .i-circled:hover, .tab-nav.tab-nav2 li.ui-state-active a, .testimonial .flex-control-nav li a, .skills li .progress, .owl-carousel .owl-dots .owl-dot, #gotoTop:hover, input.switch-toggle-round:checked + label::before, input.switch-toggle-flat:checked + label, input.switch-toggle-flat:checked + label::after, .nav-pills > li.active > a, .nav-pills > li.active > a:hover, .nav-pills > li.active > a:focus, input.switch-toggle-round:checked + label::before, input.switch-toggle-flat:checked + label, input.switch-toggle-flat:checked + label::after, .dark .entry-link:hover, .dark .fbox-effect.fbox-dark .fbox-icon i:hover, .dark .fbox-effect.fbox-dark:hover .fbox-icon i, .dark .fbox-border.fbox-effect.fbox-dark .fbox-icon i::after, .dark .i-rounded:hover, .dark .i-circled:hover, .dark .tab-nav.tab-nav2 li.ui-state-active a, .dark #gotoTop:hover, .dark input.switch-toggle-round:checked + label::before, .dark input.switch-toggle-flat:checked + label, .dark input.switch-toggle-flat:checked + label::after {
+	background-color: #2eb72e !important;
+	color: #fff !important;
+}
+
+a, h1 > span:not(.nocolor):not(.badge), h2 > span:not(.nocolor):not(.badge), h3 > span:not(.nocolor):not(.badge), h4 > span:not(.nocolor):not(.badge), h5 > span:not(.nocolor):not(.badge), h6 > span:not(.nocolor):not(.badge), .header-extras li .he-text span, .menu-item:hover > .menu-link, .menu-item.current > .menu-link, .dark .menu-item:hover > .menu-link, .dark .menu-item.current > .menu-link, .top-cart-item-desc a:hover, .top-cart-action .top-checkout-price, .breadcrumb a:hover, .grid-filter li:not(.activeFilter) a:hover, .portfolio-desc h3 a:hover, #portfolio-navigation a:hover, .entry-title h2 a:hover, .entry-title h3 a:hover, .entry-title h4 a:hover, .post-timeline .entry:hover .entry-timeline, .post-timeline .entry:hover .timeline-divider, .comment-content .comment-author a:hover, .product-title h3 a:hover, .single-product .product-title h2 a:hover, .product-price ins, .single-product .product-price, .process-steps li.active h5, .process-steps li.ui-tabs-active h5, .tab-nav-lg li.ui-tabs-active a, .team-title span, .btn-link, .page-link, .page-link:hover, .page-link:focus, .fbox-plain .fbox-icon i, .fbox-plain .fbox-icon img, .fbox-border .fbox-icon i, .fbox-border .fbox-icon img, .iconlist > li [class^="icon-"]:first-child, .dark .menu-item:hover > .menu-link, .dark .menu-item.current > .menu-link, .dark .top-cart-item-desc a:hover, .dark .breadcrumb a:hover, .dark .portfolio-desc h3 a:hover, .dark #portfolio-navigation a:hover, .dark .entry-title h2 a:hover, .dark .entry-title h3 a:hover, .dark .entry-title h4 a:hover, .dark .product-title h3 a:hover, .dark .single-product .product-title h2 a:hover, .dark .product-price ins, .dark .tab-nav-lg li.ui-tabs-active a {
+	color: #079404 !important;
+}
+
+#copyrights a {
+	color: #fff !important;
+}
+
+.badge.badge-default {
+	border: 1px solid #2eb72e !important;
+	color: #079404 !important;
+}
+
+.color, .h-text-color:hover, a.h-text-color:hover, .grid-filter.style-3 li.activeFilter a, .faqlist li a:hover, .tagcloud a:hover, .nav-tree li:hover > a, .nav-tree li.current > a, .nav-tree li.active > a {
+	color: #079404 !important;
+}
+
+input.switch-toggle-round + label::before, input.switch-toggle-round + label {
+	background-color: #079404 !important;
+}
+
+@media (min-width: 992px) {
+	.header-size-md.sticky-header-shrink #header-wrap #logo img {
+		padding: 10px;
+	}
+}
+
+.header-size-md #header-wrap #logo img {
+	padding: 10px;
+}
+
+img.alignleft {
+	width: 170px;
+}
+
+.overview > .number > span {
+	font-size: 40px;
+	line-height: 60px;
+	font-weight: 700;
+	color: #079404;
+}
+
+.overview > .number > p {
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 24px;
+	color: #999;
+}
+
+.bg-green {
+	background-color: #83ca82 !important;
+	font-size: 12px;
+	line-height: 12px;
+}
+
+.bg-green p, .bg-green h4 {
+	margin-bottom: 5px;
+}
+
+.owl-carousel li {
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	min-height: 500px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	color: #fff;
+}
+
+.owl-carousel li > * {
+	max-width: 800px;
+	margin: auto;
+}
+
+.owl-carousel li h2, .owl-carousel li h3 {
+	color: #fff;
+}
+
+.owl-carousel li .badge.badge-default {
+	background-color: #fff;
+	color: #079404;
+}
+article .portfolio-desc h3 a
+{
+    color: #555 !important;
+}
+#img-articulo {
+    width: 75%;
+}
+.entry-image a
+{
+	display: flex;
+    justify-content: center;
+}
+.si-share span {
+    font-size: 20px;
+}
+.si-share .social-icon {
+    font-size: 25px;
+}
+.tagcloud a {
+    font-size: 15px!important;
+}
+
+/* INICIO */
+.custom-testimonial .testi-image {
+	float: left;
+    margin: 0;
+    margin-bottom: 0;
+}
+
+#gotoTop {
+	display: block !important;
+}
+
+#map-google {
+	width: 100%;
+}
+
+#map-google iframe {
+	width: 100% !important;
+}
+
+/* NOSOTROS */ 
+.story-timeline .story-timeline-dots {
+	background-image: linear-gradient(#079404 0%, #079404 100%)
+}
+
+.story-timeline > .story-timeline-line {
+	background-image: linear-gradient(to bottom, #569404 0%, #079404 100%)
+}
+
+.bg-color {
+	background-color: #079404 !important;
+}
+
+/* TECNOLOGÍA */
+
+.list-group-item.active {
+	background-color: #079404;
+	border-color:#079404;
+}
+
+.list-group-item.active {
+	color: #fff !important;
+}
+
+.heading-block::after {
+	border-top: 2px solid #079404;
+}
+
+/* CONTACTO */
+
+.contacto i {
+	color: #079404 !important;
+}
+
+/* CLIENTES */
+
+.clientes img {
+	max-height: 200px;
+}
+
+#oc-clients .oc-item img {
+	height: 65px;
+}
+
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 82px;
+    right: 24px;
+    z-index: 999;
+    opacity: 1;
+    visibility: visible;
+}
+
+.whatsapp-fixed-a {
+    display: block;
+    height: 50px;
+    width: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 30px;
+    -webkit-box-shadow: 0 0 15px 6px rgb(0 0 0 / 10%);
+    -moz-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 0 15px 6px rgb(0 0 0 / 10%);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-size: 29px;
+    color: #ffffff;
+    background: #2eb72e ;
+}
+.whatsapp-fixed-a i {
+	color: #fff;
+}
+
+.header-size-md .menu-container>.menu-item>.menu-link div {
+	color: black;
+}
+
+.header-size-md .menu-container>.menu-item>.menu-link:hover div {
+	color: #2eb72e;
+}
+
+#header .menu-item.current a div{
+	color: #2eb72e;
+}
+
+.breadcrumb a {
+	color: #ffffff !important;
+}
+
+/* FOOTER */
+footer .img-certificados-footer {
+	margin-top: 8px; 
+	padding-right: 18px; 
+	border-right: 1px solid #DDD;
+	height: 50px;
+	width: 80px;
+}
+
+.btn-outline-secondary {
+	border-color: #2eb72e
+}
+
+.btn-outline-secondary:hover {
+    color: #fff !important;
+    background-color: #2eb72e;
+    border-color: #2eb72e;
+}
+
+#header:not(.sticky-header) #header-wrap .container {
+	box-shadow: none;
+}

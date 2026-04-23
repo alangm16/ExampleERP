@@ -1,0 +1,71 @@
+.tesselum-subsection{
+    padding-top: 3rem;
+    text-align: center;
+}
+
+.grdback {
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    min-height: 500px; 
+
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1; 
+  }
+  
+  .gradback::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(360deg, rgba(0,5,255,0.31976540616246496) 0%, rgba(2,2,15,0.6530987394957983) 0%, rgba(0,12,84,0.8099614845938375) 100%);
+    z-index: -1;
+  }
+
+  li.grdbacko {
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    min-height: 500px; 
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1; 
+  }
+  
+  li.gradbackone::after {
+    content: "" ;
+    position: absolute ;
+    top: 0 ;
+    left: 0 ;
+    width: 100% ;
+    height: 100% ;
+    background: linear-gradient(360deg, rgba(0,5,255,0.31976540616246496) 0%, rgba(2,2,15,0.6530987394957983) 0%, rgba(0,12,84,0.8099614845938375) 100%) !important;
+    z-index: -1 ;
+  }
+
+  ul.grdbackoo {
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    min-height: 500px; 
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1; 
+  }
+  
+  ul.gradd::after {
+    content: "" ;
+    position: absolute ;
+    top: 0 ;
+    left: 0 ;
+    width: 100% ;
+    height: 100% ;
+    background: linear-gradient(360deg, rgba(0,5,255,0.31976540616246496) 0%, rgba(2,2,15,0.6530987394957983) 0%, rgba(0,12,84,0.8099614845938375) 100%) !important;
+    z-index: -1 ;
+  }

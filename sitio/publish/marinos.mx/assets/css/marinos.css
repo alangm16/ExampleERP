@@ -1,0 +1,235 @@
+:root {
+    --primary-color: #5e3318;
+    --secondary-color: #1c3056;
+    --tertiary-color: #3a879e;
+}
+
+[v-cloak] {
+    display: none;
+}
+
+@font-face {
+    font-family: Palatino, Palatino Linotype, Palatino LT STD, Book Antiqua, Georgia, serif;
+    src: url('../fonts/paltno.ttf');
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Palatino, Palatino Linotype, Palatino LT STD, Book Antiqua, Georgia, serif !important;
+    font-weight: bold;
+    color: var(--primary-color) !important;
+}
+
+.header-bottom {
+    background-color: var(--secondary-color) !important;
+}
+
+.category-dropdown>a {
+    background: var(--primary-color) !important;
+}
+
+.footer-newsletter.bg-primary {
+    background: var(--secondary-color) !important;
+}
+
+.footer .btn.btn-rounded {
+    background: var(--tertiary-color) !important;
+    border: 0;
+    border-radius: 2px;
+}
+
+.swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: var(--tertiary-color) !important;
+}
+
+.category .category-name>a:hover,
+.text-secondary {
+    color: var(--tertiary-color) !important;
+}
+
+.page-content .text-primary {
+    color: var(--tertiary-color) !important;
+}
+
+.stage-item>svg {
+    fill: var(--secondary-color) !important;
+}
+
+.btn-dark,
+.btn-primary {
+    background: var(--tertiary-color) !important;
+    border: var(--tertiary-color) !important;
+}
+
+.btn-dark.filter-clean {
+    background: #fff !important;
+}
+
+.header-left .main-nav>.menu>ul a,
+.btn-dark.btn-outline {
+    color: #fff !important;
+}
+
+.page-title,
+.banner-subtitle,
+.icon-box-primary .icon-box-icon i {
+    color: var(--secondary-color) !important;
+}
+
+.log img {
+    height: 100% !important;
+    margin-top: -2.5rem;
+/*     margin-bottom: -2.5rem; */
+}
+
+.collapse::after {
+    display: none;
+}
+
+.padding-aboutus {
+    justify-content: center;
+}
+
+.text-shadow-black {
+    text-shadow: 0px 0px 4px #00000087;
+}
+
+.text-shadow-white {
+    text-shadow: 0px 0px 1px #d0d0d0;
+    font-weight: 600;
+}
+
+.banner-cat {
+    filter: brightness(40%);
+}
+
+.banner-cat img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.category-media{
+    width: 240px;
+    height: 240px;
+}
+
+.category-media img{
+    object-fit: cover;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+
+.menu-categorias {
+    min-width: 25rem !important;
+}
+
+.category-bar{
+    width: 90%;
+    padding-left: 10%;
+}
+
+.btn-producto {
+    padding-left: 1.5rem!important;
+    padding-right: 1.5rem!important;
+}
+
+.product-single .product-qty-form{
+    margin-bottom: 0;
+}
+
+
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 4.7vw;
+    right: 4vw;
+    z-index: 999;
+    opacity: 1;
+    visibility: visible;
+}
+
+.whatsapp-fixed-a{
+    display: block;
+    height: 60px;
+    width: 60px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 30px;
+    -webkit-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -moz-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-size: 32px;
+    color: #ffffff;
+    background: #17a943;
+} 
+
+@media (min-width: 575px){
+    .swiper-testimonials{
+        display: none !important;
+    }
+}
+
+@media (max-width: 1080px){
+    .carrusel-testimoniales > div {
+        height: 400px;
+    }
+}
+
+@media (max-width: 940px){
+    .carrusel-testimoniales > div {
+        height: 450px;
+    }
+}
+
+@media (max-width: 800px){
+    .carrusel-testimoniales > div {
+        height: 500px;
+    }
+}
+
+@media (max-width: 720px) and (min-width:575px){
+    .carrusel-testimoniales > div {
+        height: 550px;
+    }
+}
+
+@media (max-width:575px){
+    .carrusel-testimoniales > div {
+        height: 370px;
+    }
+}
+
+@media (max-width:720px){
+    .header-call{
+        display:none;
+    }
+}
+
+.phone-icon-mobile{
+    font-size: 30px;
+    color: white !important;
+    padding-left: 45%;
+}
+
+@media (max-width: 676px){
+    .search-mobile{
+        display: inline !important;
+    }
+    .header-middle .logo {
+        margin-left: 0rem !important;
+    }
+}
+
+
+
+.search-input-mobile{
+    padding:5px !important;
+    border-radius: 5px !important;
+}

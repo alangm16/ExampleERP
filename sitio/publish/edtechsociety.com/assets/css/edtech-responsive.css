@@ -1,0 +1,87 @@
+@media (max-width: 575px) {
+	.servicios-image {
+	    width: 65px;
+	    position: absolute;
+	    right: 15px;
+	    top: 5px;
+	}
+
+	.event-block-two .inner-box .text {
+	    font-size: 14px;
+	}
+
+	.event-block-two .inner-box {
+	    height: 625px;
+	}
+
+	.price-page-section {
+    	padding-top: 40px;
+	}
+
+	.contact-page-section {
+	    padding: 35px 0px 80px;
+	}
+
+	.education-section-four {
+	    padding-top: 0px;
+	}
+}
+
+@media (min-width: 576px) {
+
+}
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 992px) {
+	#beyond-hybrid-section {
+		height: 100vh;
+	}
+}
+
+@media (min-width: 1141px) {
+	.header-style-two .main-menu .navigation > li > a{	
+		font-size:13.5px;
+	}
+	.header-style-two .main-menu .navigation > li, .header-style-three .main-menu .navigation > li {
+    	margin: 0px 6px;
+	}	
+}
+@media (min-width: 1200px) {
+	.header-style-two .main-menu .navigation > li > a{	
+		font-size:14.5px;
+	}
+	.header-style-two .main-menu .navigation > li, .header-style-three .main-menu .navigation > li {
+    	margin: 0px 7px;
+	}	
+}
+@media (min-width: 1250px) {
+	.header-style-two .main-menu .navigation > li > a{	
+		font-size:15px;
+	}
+	.header-style-two .main-menu .navigation > li, .header-style-three .main-menu .navigation > li {
+    	margin: 0px 9px;
+	}
+}
+@media (min-width: 1300px) {
+	.header-style-two .main-menu .navigation > li > a{	
+		font-size:16px;
+	}
+	.header-style-two .main-menu .navigation > li, .header-style-three .main-menu .navigation > li {
+    	margin: 0px 10px;
+	}
+}
+@media (min-width: 1350px) {
+	.header-style-two .main-menu .navigation > li, .header-style-three .main-menu .navigation > li {
+    	margin: 0px 12px;
+	}
+}
+@media (min-width: 1200px) { 
+	
+}
+
+@media (min-width: 1300px) { 
+
+}

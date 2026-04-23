@@ -1,0 +1,332 @@
+/* Estilos base para la sección hero-area */
+.hero-area {
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-slider {
+    width: 100%;
+    position: relative;
+}
+
+.single-slider {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-text h2 {
+    font-size: 7rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+}
+
+.hero-slider-btn .c-btn:hover {
+    background-color: rgb(10, 9, 9);
+}
+
+/* Animaciones y estilo mejorado para el popup */
+#popup-informativo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+}
+
+#popup-informativo.mostrar {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-content {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transform: scale(0.9) translateY(20px);
+    transition: all 0.4s cubic-bezier(0.32, 0.72, 0, 1);
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#popup-informativo.mostrar .popup-content {
+    transform: scale(1) translateY(0);
+}
+
+.popup-text {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #2d3748;
+    position: relative;
+}
+
+.popup-text h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #1a365d;
+    position: relative;
+    display: inline-block;
+}
+
+.popup-text h2:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #4299e1, #3182ce);
+    border-radius: 3px;
+}
+
+.popup-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4a5568;
+    margin-bottom: 25px;
+}
+
+.popup-video {
+    flex: 1;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Eliminado el pseudo-elemento que causaba problemas */
+.popup-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    position: relative;
+    z-index: 2;
+}
+
+.popup-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.popup-close:hover {
+    background: #cbd5e0;
+    transform: rotate(90deg);
+}
+
+.popup-close:before,
+.popup-close:after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 2px;
+    background: #4a5568;
+}
+
+.popup-close:before {
+    transform: rotate(45deg);
+}
+
+.popup-close:after {
+    transform: rotate(-45deg);
+}
+
+.small-note {
+    font-size: 12px;
+    color: #718096;
+    font-style: italic;
+    margin-top: 10px;
+    display: block;
+}
+
+/* Efecto de onda al hacer clic en el botón de cerrar */
+@keyframes wave {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+.popup-video iframe{ 
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+}
+
+.popup-close:active:after {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #4299e1;
+    border-radius: 50%;
+    animation: wave 0.5s ease-out;
+    pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .popup-content {
+        flex-direction: column;
+    }
+    
+    .popup-text {
+        padding: 30px 20px;
+    }
+    
+    .popup-video {
+        height: 200px;
+        border-radius: 0 0 15px 15px;
+        aspect-ratio: 4/3; /* el iframe no respetaba el height, por eso añadi mejor esto */
+    }
+
+    .popup-video iframe{
+        position: inherit;
+    }
+    
+    .popup-text h2 {
+        font-size: 24px;
+    }
+    
+    .hero-text h2 {
+        font-size: 3rem;
+    }
+    
+    .hero-text p {
+        font-size: 1rem;
+    }
+    
+    .hero-slider-btn .c-btn {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .hero-text h2 {
+        font-size: 5rem;
+    }
+    
+    .hero-text p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .single-slider {
+        height: 60vh;
+    }
+    
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+    
+    .hero-slider-btn .c-btn {
+        font-size: 0.9rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .single-slider {
+        height: 50vh;
+    }
+    
+    .hero-text h2 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-text p {
+        font-size: 0.8rem;
+    }
+    
+    .hero-slider-btn .c-btn {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+}
+
+.small-note {
+    font-size: 10px;
+}
+
+.institution-item {
+    text-align: center;
+}
+
+.institution-name {
+    color: #094C86;
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+    line-height: 1.4;
+}
+
+.institution-line {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, #1F80A6, #094C86);
+    margin: 0 auto 6px auto;
+    border-radius: 1px;
+}
+
+.institution-acronym {
+    color: #718096;
+    font-size: 12px;
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: 1px;
+}

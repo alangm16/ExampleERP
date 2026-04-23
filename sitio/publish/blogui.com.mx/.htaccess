@@ -1,0 +1,15 @@
+RewriteEngine on
+
+# Redirigir www.blogui.com a blogui.com
+RewriteCond %{HTTP_HOST} ^www\.blogui\.com$ [NC]
+RewriteRule ^(.*)$ https://blogui.com/$1 [R=301,L]
+
+# Servir .well-known (assetlinks.json para Android App Links) sin reescribir
+RewriteRule ^\.well-known/ - [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+RewriteRule ^(.*)categoria/([^/]+)$ index.php?view=categoria&permalink=$2 [L]
+RewriteRule ^(.*)login/([^/]+)$ index.php?view=reset&action=$2 [L]
+RewriteRule ^(.*)articulo$ index.php?view=articulo [L,QSA]

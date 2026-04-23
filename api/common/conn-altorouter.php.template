@@ -1,0 +1,10 @@
+<?php 
+ 
+require $_SERVER["DOCUMENT_ROOT"] . "/dev/polo/cleverpanel/api/common/altorouterlib/AltoRouter.php";
+
+$router = new AltoRouter();
+
+$router->setBasePath('/dev/polo/cleverpanel/api/');
+
+
+?>

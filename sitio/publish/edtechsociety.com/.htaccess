@@ -1,0 +1,10 @@
+RewriteEngine on
+
+RewriteRule  ^learning$   https://learning.edtechsociety.com.mx/ [R=301,L]
+RewriteRule  ^learning-center$   https://learning.edtechsociety.com.mx/ [R=301,L]
+RewriteRule  ^learningcenter$   https://learning.edtechsociety.com.mx/ [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+RewriteRule ^(.*)propiedad/([^/]+)$ index.php?view=propiedad&id=$2 [L]

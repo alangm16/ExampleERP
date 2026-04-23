@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Página inicio -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/inicio</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Sección de Nosotros -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/nosotros</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sección de tienda -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/tienda</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://tusitio.com/blog</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Prensa -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/prensa</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/contacto</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+    <!-- Programa integral -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/programa-integral</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+      <!-- Vida sana -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/vida-sana</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+        <!-- Empresas -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/para-empresas</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+        <!-- Congreso -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/congreso</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+
+  <!-- Login -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/aula/login</loc> 
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Recuperar contraseña -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/aula/correo-contraseña</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Registro -->
+  <url>
+    <loc>https://foodforlifeinstitute.com/aula/registro</loc>
+    <lastmod>2025-10-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

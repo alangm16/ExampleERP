@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://maurten.mx/sitemap.xml
+
+# Disallow admin and private directories
+Disallow: /admin/
+Disallow: /api/
+Disallow: /functions/
+Disallow: /install/
+
+# Allow important pages
+Allow: /inicio
+Allow: /innovacion
+Allow: /tienda
+Allow: /producto
+Allow: /guia-de-abastecimiento
+Allow: /preguntas-frecuentes
+Allow: /distribuidores
+Allow: /maurten-lab
+Allow: /contacto
+
+# Allow assets for SEO
+Allow: /assets/images/
+Allow: /assets/css/
+Allow: /assets/js/
+
+# Crawl delay (optional)
+Crawl-delay: 1

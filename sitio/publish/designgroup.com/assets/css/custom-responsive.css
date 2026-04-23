@@ -1,0 +1,223 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.banner {
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Tipografía escalable */
+html {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+/* Navegación móvil */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #333;
+}
+
+.navbar .menu {
+    display: none;
+    flex-direction: column;
+}
+
+.navbar .menu.open {
+    display: flex;
+}
+
+.navbar .menu-item {
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Botones táctiles */
+.button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #b32100;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.button:hover {
+    background-color: #b32100;
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+/* Tablas y listas adaptativas */
+.table {
+    width: 100%;
+    overflow-x: auto;
+    display: block;
+}
+
+.list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.list-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Mejoras en formularios */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Animaciones sutiles */
+a, button {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .banner-content h2 {
+        font-size: 22px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+        padding: 15px;
+    }
+
+    .footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .menu-item {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .fun-facts .counter-area {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-us .row {
+        flex-direction: column;
+    }
+
+    .service-card {
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner-content h2 {
+        font-size: 20px;
+    }
+
+    .navbar {
+        font-size: 12px;
+    }
+
+    .footer {
+        text-align: center;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+        padding: 15px;
+    }
+
+    .menu-item {
+        font-size: 12px;
+    }
+
+    .banner {
+        padding: 40px 20px;
+    }
+
+    .about-us .row {
+        flex-direction: column;
+    }
+}

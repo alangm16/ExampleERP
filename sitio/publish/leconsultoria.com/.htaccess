@@ -1,0 +1,10 @@
+DirectoryIndex login.php
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+RewriteRule ^(.*)proyecto/([^/]+)$ index.php?view=proyecto&id=$2 [L]
+RewriteRule ^(.*)crear-acta/([^/]+)$ index.php?view=crear-acta&id=$2 [L]
+RewriteRule ^(.*)acta/([^/]+)$ index.php?view=acta&id=$2 [L]
+RewriteRule ^(.*)crear-formato/([^/]+)$ index.php?view=crear-formato&id=$2 [L]

@@ -1,0 +1,123 @@
+/* ====================================================
+    Custom Styles 
+==================================================== */
+
+/* ----------------------------------------------------
+    product-slide-desarrollos
+---------------------------------------------------- */
+.product-slide-desarrollos {
+    display: flex;
+    width: 100%;
+}
+
+@media (max-width: 991px) {
+    .product-slide-desarrollos {
+        display: flex;
+        width: 126%;
+    }
+}
+
+/* ----------------------------------------------------
+    white-background-section
+---------------------------------------------------- */
+.white-background-section {
+    background-color: #F2F6F7;
+}
+
+/* ----------------------------------------------------
+    description
+---------------------------------------------------- */
+.description {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 0;
+}
+
+.description__content .description__text-title-area {
+    margin-bottom: 25px;
+}
+
+.description__text-title-area .description__text {
+    max-width: 100%;
+}
+
+.description__text {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 18px;
+    line-height: 24px;
+    padding-bottom: 5px;
+}
+
+/* ====================================================
+    Modified template styles 
+==================================================== */
+
+/* ----------------------------------------------------
+    ltn__menu-widget
+---------------------------------------------------- */
+.ltn__menu-widget--fs-14 > p {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ltn__menu-widget--fs-14 > ul li {
+    margin-top: 5px;
+    list-style: inside;
+    display: list-item;
+}
+
+/* ----------------------------------------------------
+    ltn__upcoming-project
+---------------------------------------------------- */
+.ltn_upcoming-project-img__custom--column-direction {
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .ltn_upcoming-project-img__custom--column-direction {
+        justify-content: space-evenly;
+    }
+}
+
+@media (min-width: 992px) {
+    .ltn__upcoming-project-info {
+        padding-left: 50px;
+    }
+
+    .ltn__upcoming-project-info h3 {
+        display: none;
+    }
+
+    .ltn__upcoming-project-info h1 {
+        margin-top: 0;
+    }
+
+    .ltn__upcoming-project-img > h1 {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .ltn__upcoming-project-info {
+        padding-left: 0;
+    }
+
+    .ltn__upcoming-project-info h3 {
+        display: block;
+    }
+
+    .ltn__upcoming-project-info h1 {
+        margin-top: 20px;
+        display: none;
+    }
+}
+
+/* ----------------------------------------------------
+    ltn__search-by-place-slider-1-active
+---------------------------------------------------- */
+.ltn__search-by-place-slider-1-active--product-slider {
+    width: 100%;
+}

@@ -1,0 +1,21 @@
+RewriteEngine on
+
+RewriteCond %{HTTP_HOST} ^(www\.)?alumnas\.foodforlifeinstitute\.com$ [NC]
+RewriteRule ^(.*)$ https://foodforlifeinstitute.com/aula%{REQUEST_URI} [R=301,L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)registro(.*)$ index.php?view=editar-usuario&op=registro [L,QSA]
+
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+RewriteRule ^(.*)compra-curso/([^/]+)$ index.php?view=compra-curso&permalink=$2 [L]
+RewriteRule ^(.*)pagar-curso/([^/]+)$ index.php?view=pagar-curso&inscripcion=$2 [L]
+RewriteRule ^(.*)curso/([^/]+)$ index.php?view=curso&permalink=$2 [L]
+RewriteRule ^(.*)diplomado/([^/]+)$ index.php?view=diplomado&permalink=$2 [L]
+RewriteRule ^(.*)curso-linea/([^/]+)$ index.php?view=curso-linea&permalink=$2 [L]
+RewriteRule ^(.*)compra-taller/([^/]+)$ index.php?view=compra-taller&permalink=$2 [L,QSA]
+RewriteRule ^(.*)pagar/([^/]+)$ index.php?view=pagar&inscripcion=$2 [L]
+RewriteRule ^(.*)online/([^/]+)$ index.php?view=online&permalink=$2 [L]
+RewriteRule ^(.*)clase/([^/]+)$ index.php?view=clase&permalink=$2 [L]

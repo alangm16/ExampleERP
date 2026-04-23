@@ -1,0 +1,185 @@
+/* ------------ Custom Styles ---------- */
+.pb-5r{ padding-bottom: 5rem;}
+.w-100{ width: 100%;}
+.mw-100{ max-width: 100%;}
+.text-bold{ font-weight: bolder;}
+.mr-50{ margin-right: -50px;}
+.text-color-blue{ color: #042f66;}
+.text-color-orange, .reset-icon{ color: #EE7929 !important;}
+
+.img-mockup-custom{
+  width: 100%; 
+  height: auto; 
+  max-width: 100%; 
+  max-height: 100%;
+  transform: scale(1.5);
+}
+.background-content-custom{
+  background: #f3f3f7; 
+  border-radius: 1rem; 
+  padding-bottom: 2.5rem; 
+  padding-top: 2.5rem;
+}
+.list-delicheck-custom{padding: 0 8rem;}
+.custom-p{
+  padding: 3px 0 !important;
+  text-align: justify;
+}
+
+.paragraph-custom-list{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 20px 0;
+}
+.paragraph-custom-list li{
+  width: calc(50% - 1rem);
+  margin-left: 1rem;
+}
+.list-custom{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.list-custom li{
+  padding-left: 20px;
+  padding-top: 10px;
+  position: relative;
+}
+.list-custom li:before {
+  height: 8px;
+  width: 8px;
+  background:  #EE7929;
+  position: absolute;
+  content: "";
+  border-radius: 10px;
+  left: 0;
+  top: 50%;
+}
+
+.button-custom {
+  min-width: 320px;
+  border: 2px solid #EE7929;
+  background-image: -webkit-linear-gradient(30deg, #EE7929 90%, transparent 90%) !important;
+  background-image: linear-gradient(30deg, #EE7929 90%, transparent 90%) !important;
+  position: relative;
+}
+.button-custom:hover {
+  color: #EE7929 !important;
+  background-position: 280%;
+  background-color: transparent;
+}
+
+.restaurant-h1{
+  font-size: 55px;
+  line-height: 50px;
+}
+.content-background{
+  background: #fff; 
+  padding: 2rem 0;
+}
+
+#iframe{
+  width: 100%;
+  height: 400px;
+}
+.bi-telephone-fill{ fill: #fff !important;}
+.btn-phone{
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center;
+}
+.btn-phone:hover .phone-content-icon{
+  transition: all 1s ease-in-out;
+  background: #363636 !important;
+}
+.phone-content-icon{
+  margin: .5rem 0; 
+  width: 50px; 
+  height: 50px; 
+  background: #042f66; 
+  text-align: center; 
+  border-radius: 50%; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center;
+}
+
+.footer-bg{ background-color: #042f66;}
+.custom-img-section3{
+  width: 100%; 
+  border-radius: 1rem;
+}
+
+@media screen and (max-width: 1600px) {
+  .row-reset-custom100{
+    margin-right: -30px; 
+    margin-left: -30px;
+  }
+}
+@media screen and (max-width: 1480px) {
+  .mr-50{margin-right: 0px;}
+  .row-reset-custom100{
+    margin-right: 0; 
+    margin-left: 0;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .row-reset-custom100{
+    margin-right: -70px; 
+    margin-left: -70px;
+  }
+  #iframe{ height: 280px;}
+}
+@media screen and (max-width: 1285px) {
+  .row-reset-custom100{
+    margin-right: -30px; 
+    margin-left: -30px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .list-delicheck-custom{ padding: 0 4rem; }
+}
+@media screen and (max-width: 992px) {
+  .row-reset-custom100{
+    margin-right: 0; 
+    margin-left: 0;
+  }
+  .restaurant-h1{
+    font-size: 45px;
+    line-height: 50px;
+  }
+  #iframe{
+    margin-top: 1rem;
+    height: 350px;
+  }
+  .img-mockup-custom{ transform: scale(1);}
+  .paragraph-custom-list li{ width: 100% !important;}
+  .mr-50{ margin-right: 0; }
+  .footer-description h2{ font-size: 34px; }
+  .custom-img-section3{
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+  }
+  .gap { padding: 20px 0; }
+  .content-btn{
+    text-align: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  #iframe{ height: 200px; }
+  .custom-img-section3{  margin-bottom: 1rem !important; }
+  .button-custom {
+  width: 100% !important;
+}
+}
+@media screen and (max-width: 35px) {
+  .button-custom {
+  font-size: 14px !important;
+}
+}

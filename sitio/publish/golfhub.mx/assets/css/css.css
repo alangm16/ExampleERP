@@ -1,0 +1,286 @@
+@font-face {
+  font-family: 'Afacad';
+  font-style: italic;
+  font-weight: 100;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/italic-100.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: italic;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/italic-300.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: italic;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/italic-regular.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: italic;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/italic-700.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: normal;
+  font-weight: 100;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/normal-100.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: normal;
+  font-weight: 300;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/normal-300.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/normal-regular.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Afacad';
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/afacad/v1/normal-700.ttf) format('truetype');
+}
+body.scheme_original
+.top_panel_style_3 .top_panel_middle .menu_main_nav>li>a {
+  color:#606466 !important ;
+}
+body.scheme_original
+.top_panel_style_3 .top_panel_middle .menu_main_nav>li>a:hover {
+  color:#cb5d20 !important ;
+}
+
+body.scheme_original
+.menu_main_nav>li ul li a {
+  color:#606466 !important ;
+}
+
+body.scheme_original
+.menu_main_nav>li ul li a:hover {
+  color:#cb5d20 !important ;
+}
+
+body.scheme_original
+.top_panel_style_3 .top_panel_middle .menu_main_nav.light>li>a{
+  color:#fff !important;
+}
+
+.c-light {
+  color:#ECDCB3  !important;
+}
+
+.sc_team_item_position {
+  color: #c21825 !important;
+}
+a.sc_button {
+  background-color: #C55751 !important;
+}
+
+body.scheme_original .top_panel_style_3 .top_panel_middle .menu_main_nav>li>a {
+  color:#606466 !important ;
+}
+body.scheme_original .top_panel_style_3 .top_panel_middle .menu_main_nav>li>a:hover {
+  color:#cb5d20 !important ;
+}
+/* #606466 */
+body.scheme_original .menu_main_nav>li ul li a {
+  color:#606466 !important ;
+}
+
+body.scheme_original .menu_main_nav>li ul li a:hover {
+  color:#cb5d20 !important ;
+}
+
+body.scheme_dark header, body.scheme_dark .header_mobile {
+  background-color: #01302D !important;
+}
+
+body.scheme_dark header a,
+body.scheme_dark nav.menu_main_nav_area a {
+  color: #D8BE88 !important;
+}
+
+
+/* Navegación (breadcrumbs) */
+.top_panel_title_inner {
+  padding-top: 115px;
+  background-color: #152229!important;
+}
+
+.top_panel_title_inner .page_title,
+.top_panel_title_inner .breadcrumbs_item,
+.top_panel_title_inner .breadcrumbs_delimiter {
+  color: #D8BE88  !important;
+}
+
+@media only screen and (min-width: 1024px) {
+  .top_panel_title_inner {
+    padding-top: 220px;
+  }
+}
+
+@media only screen and (min-width: 1136px) {
+  .top_panel_title_inner {
+    padding-top: 115px;
+  }
+}
+
+
+/* Sobre nosotros testimonios */
+.sc_testimonials .sc_slider_controls_bottom .sc_slider_controls_wrap .sc_slider_prev,
+.sc_testimonials .sc_slider_controls_bottom .sc_slider_controls_wrap .sc_slider_next {
+  background-color: #c21825 !important;
+}
+
+
+/* Sobre nosotros equipo */
+.sc_team .sc_team_item:hover .sc_team_item_info {
+  height: 150px!important;
+  margin-top: -80px !important;
+}
+
+.sc_team_item .sc_team_item_info .sc_team_item_title a:hover {
+  color: #cb5d20!important;
+}
+
+
+/* Membresías */
+.sc_accordion .sc_accordion_item .sc_accordion_title .sc_accordion_icon {
+  background-color: #c21825!important;
+}
+
+.sc_accordion .sc_accordion_item .sc_accordion_title {
+  color: #cb5d20!important;
+  font-weight: 400!important;
+}
+
+.sc_accordion_content p {
+  color: #fff!important;
+}
+
+
+/* Eventos */
+.tribe-bar-filters-inner {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1em;
+  row-gap: 0.5em;
+
+  color: #fff!important;
+}
+
+.tribe-bar-date-filter, .tribe-bar-search-filter {
+  margin: auto 0;
+}
+
+.tribe-bar-search-filter {
+  flex-grow: 1;
+}
+
+.tribe-bar-filters input[type=text] {
+  background-color: #fff!important;
+}
+
+.tribe-bar-submit input[type=submit],
+.tribe-bar-submit input[type=submit]:hover {
+  background-color: #c21825!important;
+}
+
+#calendarioEl {
+  margin: 1rem 0;
+  color: #fff!important;
+}
+
+#calendarioEl td, #calendarioEl th {
+  border-color: #152229!important;
+}
+
+.fc-col-header-cell-cushion {
+  color: #C55751  !important;
+}
+
+/* .fc-header-toolbar.fc-toolbar.fc-toolbar-ltr {
+  align-items: flex-start;
+} */
+
+.fc-toolbar-chunk, .fc-toolbar-chunk .btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 0.5em;
+  column-gap: 0.5em;
+}
+
+.fc-toolbar-chunk {
+  justify-content: left;
+  text-align: center;
+}
+
+.fc-direction-ltr .fc-toolbar>*>:not(:first-child) {
+  margin-left: 0!important;
+}
+
+.fc-toolbar-chunk .btn-group {
+  justify-content: right;
+}
+
+.fc-daygrid-day.fc-day-today,
+.fc-timegrid-col.fc-day-today {
+  background-color: rgba(203,93,32,.15)!important;
+}
+
+.fc-daygrid-event-dot {
+  border: 4px solid rgba(194, 24, 37, 0.5)!important;
+  
+}
+
+.fc-h-event, .fc-v-event {
+  border: 1px solid rgba(194, 24, 37, 0.5)!important;
+  background-color: rgba(194, 24, 37, 0.5)!important;
+  font-weight: 400!important;
+}
+
+.eventos-boton-exportar {
+  float:right;
+}
+
+
+/* Galería */
+.pagination_pages>.active {
+  background-color: #c21825 !important;
+}
+
+.pagination_pages>a {
+  background-color: #152229!important;
+  color: #fff!important;
+}
+
+.pagination_pages>a:hover {
+  background-color: #c21825 !important;
+  color: #fff!important;
+}
+
+
+/* Contáctanos */
+.contact_services .sc_services_style_services-1 .sc_icon {
+  color: #D8BE88 !important;
+}
+
+.contact_services .sc_services_item .sc_services_item_description,
+.contact_services .sc_services_item .sc_services_item_description a {
+  color: #D8BE88;
+}
+
+.sc_form .sc_form_item.sc_form_button button:hover {
+  background-color: #D8BE88 !important;
+}
+
+
+/* Otros */
+.sc_section_inner .text_uppercase p.text_align_center {
+  font-weight: 400!important;
+}

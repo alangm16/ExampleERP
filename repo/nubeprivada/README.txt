@@ -1,0 +1,1 @@
+This folder should have permissions 755 for www-data:www-data

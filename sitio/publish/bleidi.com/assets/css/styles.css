@@ -1,0 +1,290 @@
+/* ESTILOS CUSTOM PARA PERSONALIZAR CONTENIDO */
+body{
+  overflow-x: hidden !important;
+}
+.row{
+    margin-top: 60px!important;
+}
+section.padding-buttom{
+    padding-bottom: 20px;
+}
+section.padding-top{
+    padding-top: 20px;
+}
+h1.titulos-h1{
+    color: #9ccc54 ;
+}
+img.tamano{
+    width: 80px!important;
+    height: 80px!important;
+}
+div.margin-top{
+    margin-top: 15px!important;
+}
+/* ----------------------- */
+.w100{
+  width: 100%;
+}
+.w90{
+  width: 90%;
+}
+.h100{
+  height: 100%;
+}
+nav.reset-color-palette{
+  background: #f0f4eb;
+  border-bottom: none;
+}
+section.reset-color-palette, footer.reset-color-palette{
+  background: #91c73b !important;
+}
+header.reset-color-palette {
+    /* background-image: linear-gradient(rgba(1, 1, 1, 0.3), rgba(0, 0, 0, 0.3)), url(https://trello.com/1/cards/645bc6af046b42e7ceafb32d/attachments/645bdb3c5cb2cd175c1283f4/previews/645bdb3d5cb2cd175c128506/download/1_Woman_Headphones_Tablet_Windows.jpg) !important; */
+    /* background-image: linear-gradient(rgba(1, 1, 1, 0.3), rgba(0, 0, 0, 0.3)), url(https://static.diariofemenino.com/uploads/psicologia/46353-trabajo.jpg) !important; */
+    background-image: linear-gradient(rgba(1, 1, 1, 0.3), rgba(0, 0, 0, 0.3)), url(../img/header_bg2.jpg) !important;
+    width: 100% !important;
+    /* height: 10vh !important; */
+}
+.reset-bg-form{
+  background: transparent !important;
+}
+.reset-btn-form{
+  background: rgb(236, 238, 241) !important; 
+  color: rgb(65, 75, 100);
+  border: none !important;
+}
+.reset-btn-form:hover{
+  transition: all 0.5s ease-in-out;
+  background: rgb(69, 77, 99) !important; 
+  border: none !important;
+}
+.navbar-default.affix { 
+  background-color: #f0f4eb !important;
+  padding-top: .7rem;
+}
+.navbar-brand-a{ color: #000 !important; }
+.h3-span1{ font-weight: bold; }
+.h3-span2{ font-size: 30px; }
+.color-green{ color: #91c73b; }
+.color-blue{ color: #567797; }
+.color-white{ color: #fff; }
+.form-control-textarea{
+  height: 200px !important;
+}
+.container-navbar .social_link ul{
+  margin-top: 1rem !important;
+}
+.ordenar-contacto-img img{
+  max-width: 50%;
+}
+.ordenar-contacto-img img:first-child{
+  margin-bottom: 50px;
+}
+.reset-bg-form-textarea{
+  resize: none;
+}
+@media screen and (max-width: 1500px) {
+  .form-control-textarea{
+    height: 60px !important;
+  }
+}
+@media screen and (max-width: 1210px) {
+  .brand-a-h3, .nav-ul-h3{
+    font-size: 16px !important;
+  }
+  .ordenar-contacto{
+    margin: auto 100px;
+  }
+  .ordenar-contacto-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .ordenar-contacto-img img{
+    max-width: 40% !important;
+  }
+}
+@media screen and (max-width: 991px) {
+  .mtop{
+    margin-top: 1rem;
+  }
+  .mbottom{
+    margin-bottom: .5rem;
+  }
+  .container-navbar .social_link ul{
+  margin-top: 2rem !important;
+}
+}
+@media screen and (max-width: 770px) {
+  .navbar-header{
+    width: 60% !important;
+  }
+  .h3-span2{
+    display: none;
+  }
+  .brand-a-h3{
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-a-h3 .h3-span1{
+    margin-bottom: 2px;
+    padding-bottom: 2px;
+    border-bottom: 2px solid #91c73b;
+  }
+}
+@media screen and (max-width: 570px) {
+  .header-telefono{ display: none; }
+}
+@media screen and (max-width: 470px) {
+  .container-navbar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .navbar-header{
+    width: 95% !important;
+  }
+  .navbar-header .navbar-brand{
+    text-align: center;
+    width: 100% !important;
+  }
+  .social_link .nav{
+    margin-top: 0 !important;
+  }
+  .social_link .nav .nav-ul-h3{
+    margin-top: 0 !important;
+  }
+}
+@media screen and (max-width: 500px) {
+  .ordenar-contacto{
+    margin: auto 10px;
+    /* background-color: pink; */
+  }
+  .form-contacto{
+    box-sizing: border-box;
+    margin: 15px;
+    width: 100%;
+  }
+  .ordenar-contacto-img{
+    display: flex;
+    flex-direction: column;
+  }
+    .ordenar-contacto-img img{
+    max-width: 80% !important;
+  }
+}
+
+
+/* -------------- Custom Cards ------------- */
+  .secciones{
+    display: flex !important; 
+    justify-content: center !important;
+  }
+  @media screen and (max-width: 1100px) {
+    .secciones{
+      height: 710px;
+      margin-bottom: 50px;
+    }
+  }
+  @media screen and (max-width: 991px) {
+    .secciones{
+      height: auto;
+      margin-bottom: 50px;
+    }
+  }
+  @media screen and (max-width: 450px) {
+    .custom-row{
+      margin: 0 .1rem !important;
+    }
+    img.tamano{
+      width: 50px !important;
+      height: 50px !important;
+    }
+  }
+  .imagen-cortar{
+    position: relative;
+    overflow: hidden;
+  }
+  .imagen-cortar img{
+    /* Reference: https://bennettfeely.com/clippy/   || Parallelogram */
+    border-bottom-left-radius: 3rem !important; border-bottom-right-radius: 3rem;
+    width: 100%;
+    height: 300px;
+    clip-path: polygon(0 2%, 100% 13%, 100% 100%, 0% 100%);
+  }
+  .secciones .sec-content{
+    width: 98%;
+    box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 10px 0px, rgba(255, 255, 255, 0.8) -6px -2px 10px 0px;
+    border-radius: 3rem;
+  }
+
+/* -------------- Custom Cards ------------- */
+  .banner {
+    margin-top: 86px;
+    display: flex;
+    color: #333;
+    height: 90vh !important;
+  }
+
+  .banner-text {
+    padding: 1rem;
+    flex: 1;
+    text-align: center;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center !important;
+  }
+  .banner-title {
+    font-size: 60px !important;
+    font-weight: bold;
+  }
+  .banner-subtitle {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  .banner-description {
+    font-size: 16px;
+  }
+  .banner-image {
+    flex: 1;
+    text-align: right;
+  }
+  .banner-image img {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media screen and (min-width: 1750px){
+    .banner-text { padding: 5rem !important;}
+    .banner-title { font-size: 72px !important;}
+    .banner-subtitle { font-size: 32px !important;}
+    .banner-description { font-size: 24px !important;}
+  }
+  @media (max-width: 768px) {
+    .banner {
+      flex-direction: column;
+      background-image: url(../img/header_bg2.jpg);
+      height: 70vh !important;
+    }
+    .banner-image { display: none;}
+    .banner-text {
+      background: rgba(0,0,0,0.3);
+      height: 100%;
+      order: 1;
+      color: white !important;
+    }
+    .banner-title { font-size: 40px !important;}
+    .banner-subtitle { font-size: 20px !important;}
+    .banner-description { font-size: 16px !important;}
+    .banner-image { order: 2;}
+    .banner-image img { object-position:  center center !important;}
+  }
+  @media (max-width: 471px) {
+    .banner { margin-top: 150px !important;}
+    .banner-title { font-size: 20px !important;}
+    .banner-subtitle { font-size: 16px !important;}
+    .banner-description { font-size: 16px !important;}
+  }
+  @media (max-width: 347px) {
+    .banner { margin-top: 162px !important;}
+  }

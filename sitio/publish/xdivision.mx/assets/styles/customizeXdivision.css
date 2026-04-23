@@ -1,0 +1,457 @@
+/*========== Inicio: Fonts Montserrat ==========*/
+@font-face {
+    font-family: "Montserrat Semibold";
+    src: url("../fonts/Montserrat/Montserrat-SemiBold.otf");
+}
+
+@font-face {
+    font-family: "Montserrat Regular";
+    src: url("../fonts/Montserrat/Montserrat-Regular.otf");
+}
+
+@font-face {
+    font-family: "Montserrat Light";
+    src: url("../fonts/Montserrat/Montserrat-Light.otf");
+}
+
+@font-face {
+    font-family: "Montserrat Thin";
+    src: url("../fonts/Montserrat/Montserrat-Thin.otf");
+}
+
+@font-face {
+    font-family: "Rotunda Regular";
+    src: url("../fonts/Rotunda/Rotunda-Regular.otf");
+}
+
+/*========== Fin: Fonts Montserrat ==========*/
+
+
+/*========== Inicio: Configuraciones Globales ==========*/
+.title {
+    font-family: "Montserrat Semibold", "Open Sans", "Helvetica Neue", Helvetica, sans-serif !important;
+}
+  
+.subtitle-regular {
+    font-family: "Montserrat Regular", "Open Sans", "Helvetica Neue", Helvetica, sans-serif !important;
+}
+
+.subtitle-light {
+    font-family: "Montserrat Light", "Open Sans", "Helvetica Neue", Helvetica, sans-serif !important;
+}
+
+.subtitle-thin {
+    font-family: "Montserrat Thin", "Open Sans", "Helvetica Neue", Helvetica, sans-serif !important;
+}
+
+/*========== Fin: Configuraciones Globales ==========*/
+
+/*========== Inicio: Cabecera ==========*/
+#cabecera #navbar ul li a{
+    font-family: "Rotunda Regular", "Open Sans", "Helvetica Neue", Helvetica, sans-serif !important;
+}
+/*========== Fin: Cabecera ==========*/
+
+.cta-newsletter .cta-wrapper {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+.footer-contact .contact-info address ul li .adr-info {
+    letter-spacing: 1.4px;
+    text-transform: none;
+}
+
+.footer-contact .contact-info address ul li {
+    padding: 10px 20px 10px 20px;
+}
+
+/*========== Inicio: Background Video ==========*/
+#xdivisionBgVideo {
+    object-fit: cover;
+    width: 100%;
+    height: 100vh;
+}
+/*========== Fin: Background Video ==========*/
+
+/*========== Inicio: Animaciones Iconos ¿Que hacemos? ==========*/
+
+/*.ft-centered .ft-dark-spin-vr:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/08_Icono_VR_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-vr span {
+    content: url('../images/xdivision/iconos/02_Icono_VR.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-ar:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/09_Icono_AR_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-ar span {
+    content: url('../images/xdivision/iconos/03_Icono_AR.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-rh:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/10_Icono_Render_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-rh span {
+    content: url('../images/xdivision/iconos/04_Icono_Render.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-rh:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/10_Icono_Render_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-rh span {
+    content: url('../images/xdivision/iconos/04_Icono_Render.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-rh:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/10_Icono_Render_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-rh span {
+    content: url('../images/xdivision/iconos/04_Icono_Render.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-vid:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/11_Icono_Videotracking_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-vid span {
+    content: url('../images/xdivision/iconos/05_Icono_Videotracking.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-r360:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/12_Icono_R360_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-r360 span {
+    content: url('../images/xdivision/iconos/06_Icono_R360.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}
+
+.ft-centered .ft-dark-spin-fv:hover span {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    content: url('../images/xdivision/iconos/13_Icono_FotoVideo_Bco.png');
+}
+
+.ft-centered .ft-dark-spin-fv span {
+    content: url('../images/xdivision/iconos/07_Icono_FotoVideo.png');
+    -webkit-transition: all 0.7s;
+    transition: all 0.7s;
+}*/
+
+/*========== Fin: Animaciones Iconos ¿Que hacemos? ==========*/
+
+/*========== Inicio: Numeros (Contadores) ==========*/
+.number-counters, .number-counters-dark-bg {
+    position: relative;
+    background: url(../images/xdivision/fotos/FondoNumeros.png);
+        background-position-x: 0%;
+        background-position-y: 0%;
+        background-attachment: scroll;
+        background-size: auto;
+    background-size: 100% 100%;
+    background-position: 50%;
+    background-attachment: scroll;
+}
+/*========== Fin: Numeros (Contadores) ==========*/
+
+
+/*========== Inicio: Slider Services ==========*/
+.img-services {
+    width: 90%;
+    height: 200px;
+    margin: 80px auto;
+}
+#services .sec-heading{
+    margin-bottom: 0px !important;
+}
+
+.slide .section {
+    padding-bottom: 10px;
+}
+
+.img-icons-slider {
+    width: 80px;
+    height: 80px;
+    margin: -25px 0px 0px -25px;
+    text-align: center;
+}
+
+#services p {
+    min-height: 125px;
+}
+
+#customers .bg-overlay .container .row div{
+    text-align: center;
+}
+
+.slick-prev {
+    left: 0;
+    margin-left: -50px;
+}
+
+.slick-next {
+    right: 0;
+    margin-right: -50px;
+}
+
+.t-slider-nav {
+    display: inline-block;
+    position: absolute;
+    border: none;
+    background: none;
+    top: 380px;
+    transition-duration: 0.4s, 0.6s;
+    transition-timing-function: ease, ease;
+    transition-delay: 0s, 0s;
+}
+
+.t-slider-nav:hover {
+    cursor: pointer;
+}
+
+.slick-dots {
+    text-align: center;
+    margin-top: -160px;
+}
+
+.slick-dots .slick-active {
+    border: none;
+    background: rgba(17, 17, 17, 0.295);
+    height: 20px;
+    width: 20px;
+}
+
+.slick-dots li {
+    display: inline-block;
+    margin-right: 10px;
+    height: 20px;
+    width: 20px;
+    vertical-align: middle;
+    border: 2px solid rgba(17, 17, 17, 0.295);
+    border-radius: 100px;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+}
+/*========== Fin: Slider ==========*/
+
+/*========== Inicio: Proyectos ==========*/
+
+.white-popup {
+  position: relative;
+  background: #000;
+  padding: 30px;
+  width:auto;
+  max-width: 70%;
+  margin: 20px auto;
+  border-radius: 10px;
+  font-family: "Montserrat Regular";
+}
+
+.mfp-close-btn-in .mfp-close {
+    color: #fff; 
+}
+
+.descVideoProyectos {
+    display: flex;
+    align-items: center;
+    margin: 15px 0px;
+}
+/*========== Fin: Proyectos ==========*/
+
+/*========== Inicio: Customers ==========*/
+
+#customers .bg-overlay {
+    padding: 60px 0px;
+}
+
+.img-customers {
+    display: block;
+    width: 80%;
+    height: 85px;
+    margin: 20px auto;
+}
+
+/*========== Fin: Customers ==========*/
+
+/*========== Inicio: Media Queries ==========*/
+
+@media screen and (max-width: 1300px) {
+    .slick-prev {
+        margin-left: -10px;
+    }
+    
+    .slick-next {
+        margin-right: -10px;
+    }
+
+    #about p{
+        min-height: 80px;
+    }
+
+    
+}
+
+@media screen and (max-width: 1199px) {
+    .t-slider-nav {
+        top: 650px;
+    }
+    .img-services {
+        width: 40%;
+        height: 270px;
+    }
+    .slick-prev {
+        margin-left: 60px;
+    }
+    
+    .slick-next {
+        margin-right: 60px;
+    }
+
+    #services p{
+        min-height: 50px;
+    }
+
+    #services .ws-s {
+        padding-bottom: 0px;
+    }
+
+    .slick-dots {
+        text-align: center;
+        margin-top: -110px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    
+    .t-slider-nav {
+        top: 700px;
+    }
+    .img-services {
+        width: 60%;
+        height: 270px;
+    }
+    .t-slider-nav img{
+        width: 50px;
+        height: 90px;
+    }
+    .number-counters, .number-counters-dark-bg {
+        background-size: cover;
+    }
+
+    .img-services {
+        margin: 0px auto;
+    }
+
+    .footer-contact .contact-info address {
+        padding-top: 100px;
+    }
+
+    .footer-contact .contact-info .footer-map {
+        height: 490px;
+    }
+
+    .cta-newsletter .cta-wrapper {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    #services p{
+        min-height: 100px;
+    }
+
+    .fadeInRight{
+        padding-top: 40px  !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .t-slider-nav img{
+        width: 40px;
+        height: 80px;
+    }
+    
+    .white-popup {
+        max-width: 95%;
+    }
+    .white-popup video{
+        height: 30vh;
+    }
+
+    .portfolio-columns-fw, .portfolio-columns-boxed {
+        margin-top: 120px;
+    }
+    
+}
+
+
+@media screen and (max-width: 600px) {
+    .footer-contact .contact-info .footer-map {
+        height: 650px;
+    }
+    .slick-dots li {
+        height: 15px;
+        width: 15px;
+    }
+
+    .slick-dots {
+        text-align: center;
+        margin-top: -80px;
+    }
+
+    .img-services {
+        width: 60%;
+        height: 200px;
+    }
+    
+}
+
+@media screen and (max-width: 550px) {
+    
+    .img-services{
+        margin: 0px auto;
+    }
+    .slick-prev {
+        margin-left: 40px;
+    }
+    
+    .slick-next {
+        margin-right: 40px;
+    }
+    
+}
+/*========== Fin: Media Queries ==========*/

@@ -1,0 +1,59 @@
+RewriteEngine on
+
+# Redirigir www.combustec.com.mx a combustec.com.mx
+RewriteCond %{HTTP_HOST} ^www\.combustec\.com\.mx$ [NC]
+RewriteRule ^(.*)$ https://combustec.com.mx/$1 [R=301,L]
+
+# Forzar HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Compresión GZIP
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# Cache de navegador
+<IfModule mod_expires.c>
+    ExpiresActive on
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
+
+# Routing para vistas
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+# URLs amigables para secciones
+RewriteRule ^inicio/?$ index.php?view=inicio [L]
+RewriteRule ^quienes-somos/?$ index.php?view=quienes-somos [L]
+RewriteRule ^productos/?$ index.php?view=productos [L]
+RewriteRule ^servicios/?$ index.php?view=servicios [L]
+RewriteRule ^proyectos/?$ index.php?view=proyectos [L]
+RewriteRule ^contacto/?$ index.php?view=contacto [L]
+
+# Seguridad
+<Files ".htaccess">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Prevenir acceso a archivos sensibles
+<FilesMatch "\.(env|log|sql|bak|old|tmp)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

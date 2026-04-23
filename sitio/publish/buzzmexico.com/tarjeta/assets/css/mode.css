@@ -1,0 +1,80 @@
+.switch {
+    background: #343d5b;
+    border-radius: 1000px;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    outline: none;
+    margin-top: 1rem;
+}
+
+.switch span {
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    display: block;
+    background: none;
+    color: #ffff;
+}
+
+.switch::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    background: #f1f1f1;
+    top: 0;
+    left: 0;
+    right: unset;
+    border-radius: 100px;
+    transition: 0.3s ease all;
+    box-shadow: 0px 0px 2px 2px rgba(0, 0, 0, 0.2);
+}
+.active-switch {
+    background: orange;
+}
+
+.active-switch::after {
+    color: #000;
+    left: unset !important;
+    right: 0 !important;
+        }
+
+.dark {
+    --background-second-color: #192229;
+    --background-color: #202023;
+    --color: white;
+    background: var(--background-color);
+    transition: background 300ms;
+    color: var(--color);
+}
+
+.dark .navbar-custom  {
+    background-color: var(--background-color);
+    transition: background 300ms;
+    
+}
+
+.dark * {
+    color: var(--color);
+}
+
+.dark .user-name, .dark .form-select, .dark .cc-picker-code, .dark .form-control, .dark #card-element, .dark .ElementApps .dark .InputElement{
+    color: var(--color) !important; 
+}
+
+.dark .card, .dark .footer, .dark .left-side-menu, .dark .logo-box, .dark .dropdown-menu, .dark .modal-content, .dark .form-select, .dark .form-control, .dark .cc-picker-code, .dark #card-element, .dark .cc-picker-code-filter, .dark .cc-picker-code-list, .dark .swal2-popup, .dark .swal2-popup .swal2-success-circular-line-left, .dark .swal2-popup .swal2-success-circular-line-right, .dark .swal2-success-fix, .dark .collapse .nav-second-level, .dark .collapsed, .dark .collapse-mode {
+    background-color: var(--background-second-color) !important;
+    transition: background 300ms;
+    
+}
+
+.dark .cc-picker-code-list li:hover{
+    background-color: var(--background-color);
+}
+
+.dark .dropdown-item:hover{
+    background-color: var(--background-color);
+}

@@ -1,0 +1,24 @@
+RewriteEngine On
+
+# Redirigir validar/<HASH> a index.php?view=validar&hash=<HASH>
+RewriteRule ^validar/([a-z0-9]+)$ index.php?view=validar&hash=$1 [L,QSA]
+
+# Redirigir validar a index.php?view=validar
+RewriteRule ^validar/?$ index.php?view=validar [L,QSA]
+
+# Redirigir test a index.php?view=test
+RewriteRule ^test/?$ index.php?view=test [L,QSA]
+
+# Redirigir la raíz a index.php?view=main
+RewriteRule ^$ index.php?view=main [L,QSA]
+
+# Configuración adicional
+Options -Indexes
+DirectoryIndex index.php
+
+# Headers de seguridad
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>

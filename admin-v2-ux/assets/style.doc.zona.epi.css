@@ -1,0 +1,79 @@
+@font-face {
+		font-family: 'ArialNarrow';
+		src: url('./assets/fonts/ArialNarrow.ttf');
+		}
+		.title{
+			font-size: 11px;
+		}
+		.reporte{
+			align-items: center;
+			display: flex;
+			flex-direction: column;
+			background-color: none;
+			margin-top: 40px;
+		}
+		.red{
+			background-color: #ff0000;
+		}
+		#reporte{
+			background-color: none;
+		}
+		.reporte table, .reporte  th, .reporte td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+			font-family: 'Arial_Narrow';
+        }
+                
+        .espacio  {
+            height:26px;
+
+           
+		}
+        .campo {
+            width: 120px;
+        }
+        .left {
+            text-align: left !important;
+            height: 30px;
+            background-color: #b6b5b5;
+            width: 100px;
+        }
+        table {
+             width: 90%; 
+			 background-color: none;
+        }
+        .restrictions{
+            font-size: 9px;
+        }
+        .background{
+            background-color: #b6b5b5; 
+        }
+		.actividades{
+			 min-width: 250px;
+			 text-align: left;
+		}
+		.horas{
+			min-width: 50px;
+		}
+		.wtg{
+			min-width: 70px;
+		}
+		
+			table {
+
+			overflow-x:auto;
+			}
+			table td {
+			word-wrap: break-word;
+			max-width: 500px;
+			}
+			#datatable-actividades td {
+			white-space:inherit;
+			}
+
+		.sticky {
+			position: fixed;
+			top: 0;
+			width: 100%;
+		}

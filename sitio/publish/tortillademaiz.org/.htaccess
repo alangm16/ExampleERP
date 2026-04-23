@@ -1,0 +1,29 @@
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L]
+RewriteRule ^(.*)categorias/([^/]+)$ index.php?view=categorias&cat=$2 [L]
+RewriteRule ^(.*)articulos/([^/]+)$ index.php?view=articulos&id=$2 [L]
+
+RewriteRule ^(.*)Actualidad/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Agricultura/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Cocina/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Cultura/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Emprendimientos/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Salud/([^/]+)$ index.php?view=articulos&id=$2 [L]
+RewriteRule ^(.*)Tecnología/([^/]+)$ index.php?view=articulos&id=$2 [L]
+
+RewriteRule ^(.*)articulo/([^/]+)$ blog_redireccion.php?articulo=$2 [L]
+
+RewriteRule ^(.*)proyecto/([^/]+)$ index.php?view=proyectos&id=$2 [L]
+RewriteRule ^(.*)directoriodelmaiz/([^/]+)$ index.php?view=proyectos&art=$2 [L]
+
+ExpiresActive On
+ExpiresByType image/ico A15552000
+ExpiresByType image/gif A31556926
+ExpiresByType image/png A31556926
+ExpiresByType image/jpg A31556926
+ExpiresByType image/jpeg A31556926
+ExpiresByType text/javascript A31556926
+ExpiresByType text/css A31556926

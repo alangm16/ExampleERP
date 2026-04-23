@@ -1,0 +1,260 @@
+/* ===================== Generales ===================== */
+/* Tipografía Montserrat */
+@font-face {
+    font-family: "Montserrat-Regular";
+    src: url("../fonts/Montserrat/Montserrat-Regular.otf");
+}
+@font-face {
+    font-family: "Montserrat-Bold";
+    src: url("../fonts/Montserrat/Montserrat-Bold.otf");
+}
+
+.font-montserrath {
+    font-family: "Montserrat-Regular";   
+}
+p {
+    color: #000000;
+    font-family: "Montserrat-Regular" !important;
+}
+.text-orange-clever {
+    color: #FF9301 !important;
+}
+.text-azul-clever{
+    color: #152a57 !important;
+}
+
+/* Tamaños y tipo de texto */
+.text-none {
+    text-transform: none !important;
+}
+.font-size-sm {
+    font-size: 0.925rem !important;
+}
+.font-size-lg {
+    font-size: 1.08rem !important;
+}
+.font-size-h6 {
+    font-size: 1.175rem !important;
+}
+
+/* Titles */
+.section .section-subtitle {
+    color: #FF9301;
+}
+
+/* Cards description */
+.boxes article .box-desc {
+    font-weight: bolder;
+    text-align: left;
+    line-height: 100%;
+}
+
+.box .box-icon {
+    margin-top: 0px;
+}
+
+.box-icon i {
+    font-size: 32px;
+    vertical-align: middle;
+}
+
+.icon-servicios {
+    font-size: 50px;
+    vertical-align: middle;
+}
+
+.box.has-left-icon .box-title {
+    font-family: "Montserrat-Bold" !important;
+}
+.box.has-secondary-bg .box-icon i {
+    color: #fff;
+}
+
+/* Footer */
+.footer .list-items {
+    margin-left: 1.5rem;
+}
+.footer .list-items li a {
+    font-size: 0.925rem !important;
+    font-weight: bolder !important;
+    color: #ffffff;
+}
+.rounded-image {
+    border-radius: .25rem!important;
+}
+
+/* ===================== Navbar ===================== */
+
+/* Azul */
+.navbar .navbar-menu.navbar-blue li a:hover {
+    color: #152a57;
+}
+.navbar .navbar-menu.navbar-blue> li:hover::before {
+      background: #152a57; }
+
+/* Naranja */
+.navbar .navbar-menu.navbar-orange li a:hover{
+    color: #FF9301;
+}
+.navbar .navbar-menu.navbar-orange> li:hover::before {
+    background: #FF9301; 
+}
+
+.navbar a {
+    font-family: "Montserrat-Regular";
+}
+
+/* ===================== Index ===================== */
+/*.header.has-style5 .header-img img {
+        width: 100%; 
+} 
+
+@media screen and (min-width: 1800px) {
+    .header.has-style5 .header-img img {
+        width: 160%; 
+    }
+}*/
+
+.index-features .header-desc {
+    max-width: 58rem;
+    margin-bottom: 40px;
+}
+/* Titulo nav*/
+.header.has-style5 .header-title {
+    font-size: 53px;
+}
+@media screen and (max-width: 1200px) {
+    .header.has-style5 .header-title {
+        font-size: 47px;
+    }
+}
+@media screen and (max-width: 992px) {
+    .header.has-style5 .header-title {
+        font-size: 60px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .header.has-style5 .header-title {
+        font-size: 36px;
+    }
+}
+/* Titulo demo*/
+.header.has-style1 .header-title {
+    font-size: 3.3rem !important;
+    font-weight: bolder;
+}
+@media screen and (max-width: 768px) {
+.header.has-style1 .header-title {
+    text-align: center;
+    font-size: 30px !important;
+    margin-bottom: 20px;
+}
+}
+.draw::before {
+    width: 82%;
+    bottom: -35px;
+    right: 0rem;
+}
+
+.st-mxwidht-none {
+    max-width: none !important;
+}
+
+.section .section-shape2 {
+    top: 45%;
+}
+
+
+/* ===================== Services ===================== */
+
+.section-testimonial .client-quote{
+    line-height: 120%;
+}
+
+.section.section-services3 .service-boxes .service-box.is-active{
+    background: #152a57;
+}
+
+.section.section-services3 .service-boxes .service-box h5 {
+    font-family: "Montserrat-Bold";
+}
+
+.section.section-services3 .service-boxes .service-box.is-active i {
+    color: #fff !important;
+}
+
+.section.section-services3 .service-boxes .service-box i{
+    color: #152a57 !important;
+}
+
+.section.section-services3 .service-boxes .service-box.is-active ion-icon {
+    color: #fff !important;
+}
+
+.section.section-services3 .service-boxes .service-box ion-icon{
+    color: #152a57 !important;
+}
+
+.section.section-steps .SimpleSteps__step::before {
+    background: #FF9301;
+}
+/* ===================== About ===================== */
+
+/*Numbers*/
+.section.section-counter .counter-item .counter-name {
+    color: #000000 !important;
+    font-weight: bolder;
+    margin-top: 5px;
+}
+
+/* List */
+.list-items .item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.list-items .item ion-icon{
+    font-size: 20px;
+}
+
+/*Trajectory*/
+.card-faq {
+    padding: 40px 30px 0px 30px;
+}
+
+.card-faq-last {
+    padding-bottom: 40px ;
+}
+
+
+/* ===================== NearShore ===================== */
+.section.section-feautures2 {
+    background: none !important;
+    position: relative !important; 
+}
+
+/* ===================== Contact ===================== */
+.header-contact .header-desc {
+    max-width: 30rem;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+/* Articles removed default content */
+.section .items-contact .contact-item h6::before {
+    content: none !important;
+}
+
+.section .items-contact .contact-item h6 {
+    padding-left: 0 !important;
+}
+
+.list-decimal li {
+    list-style: decimal !important;
+    font-family: "Montserrat-Regular" !important;
+}
+.list-disc li {
+    list-style: disc !important;   
+    font-family: "Montserrat-Regular" !important;
+}

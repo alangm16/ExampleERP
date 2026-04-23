@@ -1,0 +1,593 @@
+@media screen and (max-width: 489px) {
+    .fc-daygrid-dot-event .fc-event-title{
+        font-size: 8px !important;
+    }
+    .fc-event-main .fc-event-title{
+        font-size: 8px !important;
+    }
+}
+
+.side_wrap .open{
+    top: 50px;
+}
+
+@media screen and (max-width: 960px) { .sc_socials
+    { margin-top: 0px !important; } 
+    aside.widget_socials:first-of-type {
+        display: flex;
+        flex-direction: row;
+    }
+    aside.widget_socials:last-of-type {
+        display: none;
+    }
+    .sc_content .custom_slider_1 .alter_dark_bg{
+        margin-left: 57px !important;
+    }
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+}
+@media screen and (max-width: 919px) { .sc_socials
+    { margin-top: 20px !important; 
+    } aside.widget_socials:first-of-type {
+        display: none;
+    }
+    aside.widget_socials:last-of-type {
+        display: block;
+    }
+    .custom_slider_1 .sc_columns .sc_column_item_inner{
+        padding: 0 3.75em 3.75em !important;
+    }
+    .footer_wrap_inner{
+        margin-bottom: -10px;
+    }
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+}
+
+@media screen and (max-width: 767px) { .sc_socials
+    { margin-top: 5px !important; } 
+    aside.widget_socials:first-of-type {
+        display: none;
+    }
+    aside.widget_socials:last-of-type {
+        display: block;
+    }
+    .custom_slider_1 .sc_columns .sc_column_item_inner{
+        padding: 0 3.75em 3.75em !important;
+    }
+    .footer_wrap_inner{
+        margin-bottom: -10px;
+    }
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+    .espacio-margin{
+        margin-bottom: 0px !important;
+    }
+    .select-img-primera{
+        margin-top: 20px !important;
+    }
+}
+
+@media screen and (max-width: 639px) { .sc_socials
+    { margin-top: 12px !important; } 
+    aside.widget_socials:first-of-type {
+        display: none;
+    }
+    aside.widget_socials:last-of-type {
+        display: block;
+    }
+    .custom_slider_1 .sc_columns .sc_column_item_inner{
+        padding: 0 3.75em 3.75em !important;
+        display: none;
+    }
+    .footer_wrap_inner{
+        margin-bottom: -10px;
+    }
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+}
+
+@media (max-width: 410px) {
+    .sc_socials {
+        margin-top: 0px !important;
+    }
+    
+    aside.widget_socials:first-of-type {
+        display: none;
+    }
+    
+    aside.widget_socials:last-of-type {
+        display: block;
+    }
+    
+    .custom_slider_1 .sc_columns .sc_column_item_inner {
+        padding: 0 3.75em 3.75em !important;
+        display: none;
+    }
+    
+    .footer_wrap_inner {
+        margin-bottom: 0px;
+        padding-bottom: 18px;
+    }
+    
+    #footer {
+        display: grid;
+    }
+    
+    .margin_top_huge {
+        margin-top:47.6px !important;
+    }
+    .margin_bottom_huge{
+        margin-bottom: 97.6px !important;
+    }
+    .sc_section.greeting_section .sc_section_content{
+        padding: 0;
+        margin-bottom: -20px;
+    }
+    .header_mobile .logo_main{
+        padding-left: 30px !important;
+    } 
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+
+}
+
+@media screen and (min-width: 410px) {
+    .header_mobile .logo {
+        padding-left: 40px;
+    }
+    .header_mobile .logo_main{
+        padding-left: 23px !important;
+    }
+    .margin_left_aside{
+        margin-left: 0px ;
+    }
+}
+
+@media screen and (min-width: 420px) {
+    .header_mobile .logo {
+        padding-left: 40px;
+    }
+    .header_mobile .logo_main{
+        padding-left: 40px !important;
+    }
+    .margin_left_aside{
+        margin-left: 25px ;
+    }
+}
+
+@media screen and (min-width: 960px) { .sc_socials
+    { margin-top: 5px !important; } 
+    aside.widget_socials:first-of-type {
+        display: flex;
+        flex-direction: row;
+    }
+    aside.widget_socials:last-of-type {
+        display: none;
+    }
+    #footer {
+        display: -webkit-inline-box !important;
+        }
+    
+    .scheme_dark .custom_slider_1{
+        margin-left: 57px !important;
+    }
+    .margin_left_aside{
+        margin-left: -30px ;
+    }
+}
+
+@media (max-width: 360px){
+    .header_mobile .logo_main{
+        padding-left: 10px !important;
+    }
+}
+.form-check-input:checked {
+    border-color: #22655E !important;
+}
+
+.form-check-input:checked {
+    background-color: #22655E !important;
+    border-color: #22655E !important;
+}
+
+.menu_main_nav_area{ 
+    padding-bottom: 5px !important;
+} 
+
+.woocommerce #content input.button, .woocommerce #content input.button.alt, .woocommerce #respond input#submit, .woocommerce #respond input#submit.alt, .woocommerce a.button, .woocommerce a.button.alt, .woocommerce button.button, .woocommerce button.button.alt, .woocommerce input.button, .woocommerce input.button.alt, .woocommerce-account .addresses .title .edit, .woocommerce-page #content input.button, .woocommerce-page #content input.button.alt, .woocommerce-page #respond input#submit, .woocommerce-page #respond input#submit.alt, .woocommerce-page a.button, .woocommerce-page a.button.alt, .woocommerce-page button.button, .woocommerce-page button.button.alt, .woocommerce-page input.button, .woocommerce-page input.button.alt {
+    border-radius: 6px;
+}
+
+.top_panel_style_3 .top_panel_middle .menu_main_wrap {
+    margin: 1em 3.75em 0 0;
+}
+
+.top_panel_style_3 .top_panel_middle .logo {
+    margin: -0.5em 0 0 2em;
+    float: left;
+}
+
+body.scheme_original .top_panel_style_3 .top_panel_middle .menu_main_nav>li>a {
+    color: #D8BE88  !important;
+
+}
+
+.top_panel_style_3 .top_panel_middle .booking_link a {
+    margin-bottom: 0;
+    border-radius: 6px;
+    font-family: 'Afacad Flux';
+    font-weight: 600;
+}
+
+.top_panel_wrap .widget_shopping_cart .buttons a.button:hover, .woocommerce #content input.button.alt:hover, .woocommerce #content input.button:hover, .woocommerce #respond input#submit.alt:hover, .woocommerce #respond input#submit:hover, .woocommerce a.button.alt:hover, .woocommerce a.button:hover, .woocommerce button.button.alt:hover, .woocommerce button.button:hover, .woocommerce input.button.alt:hover, .woocommerce input.button:hover, .woocommerce-account .addresses .title .edit:hover, .woocommerce-page #content input.button.alt:hover, .woocommerce-page #content input.button:hover, .woocommerce-page #respond input#submit.alt:hover, .woocommerce-page #respond input#submit:hover, .woocommerce-page a.button.alt:hover, .woocommerce-page a.button:hover, .woocommerce-page button.button.alt:hover, .woocommerce-page button.button:hover, .woocommerce-page input.button.alt:hover, .woocommerce-page input.button:hover {
+    color: #fff;
+    background-color: #d65f6f;
+}
+.iti__flag {background-image: url("path/to/flags.png");}
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .iti__flag {background-image: url("path/to/flags@2x.png");}
+}
+/* RESERVACIONES */
+.bootstrap-timepicker-hour,
+.bootstrap-timepicker-minute {
+    padding: 0 !important;
+    background-color: none !important;
+}
+
+.datepicker table tr td.disabled,
+.datepicker table tr td.disabled:hover {
+    background: #eee !important;
+}
+
+@media (max-width: 990px) {
+    #list-tabs {
+        display: none !important;
+    }
+    .movilpass{
+        display: block !important;
+        color: #c21825;
+        text-align: center; 
+       margin-bottom: 5px;
+       font-size: 16px;
+       font-weight: 500;
+    }
+   
+}
+@media (min-width: 769px){
+    .reserva-movil{
+        display: none;
+    }
+    .total-movil{
+        display: none;
+    }
+
+}
+@media (max-width: 768px) {
+    .woocommerce-checkout-review-order-table{
+        display: none;
+    }
+
+    .cancel-button{
+        display: block;
+        text-align: center;
+        background-color: #C55751 !important;
+        color: #D8BE88 !important;
+        margin: auto;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .reserva-movil{
+        margin-left: 10%;
+    }
+    .total-movil{
+        margin-top: 30px;
+        text-align: end;
+        margin-left: 60%;
+    }
+
+}
+
+.woocommerce input[type=text], .woocommerce input[type=number], .woocommerce input[type=email], .woocommerce input[type=search], .woocommerce input[type=password], .woocommerce input[type=tel], .woocommerce select, .woocommerce select.orderby, .woocommerce textarea {
+    background-color: #FAF5E4 ;
+    border: 1px solid #b5b5b5;
+    border-radius: 10px;
+    color: #0C2F43;
+    font-weight: 400;
+}
+
+.btn-danger {
+    color: #D8BE88 !important;
+    background-color: #C55751 !important;
+    border-color: #C55751 !important;
+}
+
+.header_mobile .logo {
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+.header_mobile .logo_main {
+    height: 30px;
+}
+
+.top_panel_title_inner {
+    padding-top: 0px;
+    background-color: #22655E !important;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+@media only screen and (min-width: 1136px) {
+    .top_panel_title_inner {
+        padding-top: 0px;
+    }
+}
+
+.iti.iti--allow-dropdown {
+    width: 100%;
+}
+
+.btn-red-gollfhub {
+    color: #D8BE88;
+    background-color: #C55751;
+}
+
+.btn-red-gollfhub:hover {
+    color: #D8BE88;
+    background-color: #A61D10 ;
+}
+
+.cancel-button:hover {
+    color: #D8BE88 !important;
+    background-color: #A61D10 !important;
+}
+
+.movilpass{
+    display: none;
+}
+
+.select-img{
+    width: 500px; 
+    height: auto;
+}
+
+[type=radio]:checked + img {
+    outline: 5px solid #C55751;
+  }
+
+.select-label{
+    text-align: center;
+    position: relative;
+    margin: -28px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.404);
+    color:#0C2F43;
+    width: 45%;
+    font-weight: bold;
+    font-family: "Afacad Flux";
+}
+
+@media (max-width: 768px) {
+    .select-img{
+        margin-top: 30px;
+    }
+}
+  
+  ul {
+    list-style-type: none;
+  }
+  
+  .fake-select ul {
+    display: none;
+  }
+  
+  .fake-select.active ul {
+    display: inline-block;
+  }
+  
+  .selected:hover {
+    cursor: pointer;
+  }
+  
+  .fake-select li:hover {
+    background-color: blue;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  .fake-select:hover .img {
+    outline: 1px solid red;
+  }
+
+  .fake-select {
+    display: flex;
+    position: absolute;
+    z-index: 99;
+    margin-top: -17px;
+    margin-left: 199px;
+  }
+
+  .img-piso {
+    text-align:end;
+    position: relative;
+    margin-left: 290px;
+    display: flex;
+    justify-content:end;
+    width: 35%;
+    font-weight: bold;
+  }
+
+  @media (max-width: 479px) {
+    .img-piso{
+        margin-left: 50px;
+        width: 80%;
+    }
+}
+/*Estilo para boton de contacto de whatsapp*/
+.fixed-whatsapp{
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    z-index: 999;
+    background-color: #25D366;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in-out;
+    }
+    .fixed-whatsapp .icon-fixed{
+        display: flex !important;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.1s ease-in-out;
+    font-size: 40px !important;
+    color: #fff;
+    }
+    .fixed-whatsapp:hover{
+    transition: all 0.5s ease-in-out;
+    background-color: #075E54;
+    }
+
+/* Estilo para alinear correo */
+.container-email-w100{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.container-email-w100 .center-flex-start{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.container-email-w100 .center-flex-start input{
+    width: 100%;
+}
+
+.boton-desactivado-pagar{
+    opacity: 0.5;
+    cursor: not-allowed;
+} 
+
+    /* Estilos para mostrar títulos completos */
+    .fc-event {
+        white-space: normal !important;
+        height: auto !important;
+        min-height: 30px;
+    }
+    
+    .fc-daygrid-day-frame {
+        min-height: 100px; /* Aumenta la altura de las celdas de los días */
+    }
+    
+    .fc-event-title {
+        white-space: normal;
+        word-wrap: break-word;
+        overflow: visible;
+        line-height: 1.2;
+    }
+    
+    .fc-scrollgrid-sync-inner{
+        background-color: #014B46 !important;
+    }
+
+    .display_block {
+        display: inline-block; 
+        height: auto;
+        line-height: normal; 
+        padding: 0; 
+    }
+    .column-1_4 {
+        display: block; 
+        height: auto; 
+    }
+
+    .textwidget, .display_block {
+        display: inline-block;
+        height: auto;
+    }
+
+.lista-reglas {
+    list-style-type: disc; 
+    padding-left: 20px;
+    font-size: 1.5em;
+}
+
+.espacios-resumen-compra{
+    margin-top: 1em !important;
+    padding-top: 1em !important;
+}
+
+.ajuste-padding-total-compra{
+    padding: 1em 0 0 !important;
+}
+
+.ajustes-resumen-compra{
+    padding: 2.3em 2.3em !important;
+}
+
+span.d-block{
+    font-size: 1.2em !important;
+} 
+.tamano-resumen-compra{
+    font-size: 1.2em !important;
+}  
+
+span.total.woocommerce-Price-amount.amount{
+    font-size: 1.3em !important;
+} 
+
+.checkbox-label-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-check-tamano {
+    font-size: 1.2em;
+}
+
+th.datepicker-switch {
+    pointer-events: none;
+}
+
+/* Ocultar los días no laborales y fechas pasadas o futuras
+td.disabled.day, td.disabled.day.disabled-date,td.old.disabled.day.disabled-date{
+    color: #eee !important;
+} */
+
+.overlay-alerta {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(44, 44, 44, 0.36);
+    z-index: 9998;
+}
+.swal2-container {
+    z-index: 9999 !important;
+    padding: 1em !important;
+}
+.swal2-actions {
+    margin-top: 0px;
+}
+.label-mensaje-contador {
+    color: #c21825;
+    font-weight: bold;
+    font-size: 1.125em;
+}

@@ -1,0 +1,92 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('icomoon.eot');
+  src:  url('icomoon.eot') format('embedded-opentype'),
+    url('icomoon.ttf') format('truetype'),
+    url('icomoon.woff') format('woff'),
+    url('icomoon.svg') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="newicon-"], [class*=" newicon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.newicon-18:before {
+  content: "\e911";
+}
+.newicon-19:before {
+  content: "\e912";
+}
+.newicon-20:before {
+  content: "\e913";
+}
+.newicon-21:before {
+  content: "\e914";
+}
+.newicon-22:before {
+  content: "\e915";
+}
+.newicon-11:before {
+  content: "\e906";
+}
+.newicon-12:before {
+  content: "\e907";
+}
+.newicon-13:before {
+  content: "\e908";
+}
+.newicon-14:before {
+  content: "\e909";
+}
+.newicon-15:before {
+  content: "\e90a";
+}
+.newicon-16:before {
+  content: "\e90b";
+}
+.newicon-17:before {
+  content: "\e910";
+}
+.newicon-032:before {
+  content: "\e903";
+}
+.newicon-01:before {
+  content: "\e901";
+}
+.newicon-02:before {
+  content: "\e902";
+}
+.newicon-03:before {
+  content: "\e900";
+}
+.newicon-05:before {
+  content: "\e904";
+}
+.newicon-062:before {
+  content: "\e90c";
+}
+.newicon-07:before {
+  content: "\e90d";
+}
+.newicon-08:before {
+  content: "\e90e";
+}
+.newicon-06:before {
+  content: "\e905";
+}
+.newicon-10:before {
+  content: "\e90f";
+}

@@ -1,0 +1,11 @@
+@media (max-width: 990px) {
+  #container-panel {
+  	flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .next-big-thing-area .next-big-thing-content .next-big-thing-list {
+  	flex-direction: column;
+  }
+}

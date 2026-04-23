@@ -1,0 +1,146 @@
+<?php 
+
+if(!isset($_REQUEST["orden"])) {
+    echo    "<script>
+                window.location.replace('./inicio');
+            </script>";
+}
+
+
+	$opts = [
+		"http" => [
+		"method" => "GET",
+		"header" =>
+		"token: ".$token." \r\n"
+		]
+	];
+    //Obtener categoría
+	$context = stream_context_create($opts);
+	$response = file_get_contents($global_apiserver.'/public/ecommerce/orden/?orden='.$_REQUEST["orden"], false, $context);
+    $response = json_decode($response, true)["data"];
+    $productos = json_decode($response["PRODUCTOS"], true);
+    $costo_envio = json_decode($response["COSTO_ENVIO"]);
+	//$categorias = json_decode($reponse, true);
+
+?>
+
+<style>
+    .tbl-detalle-pedido h2{
+        margin-top: 30px;
+        margin-bottom: 20px;
+        font-size: 25px;             
+    }
+
+    .tbl-detalle-pedido .tbl-detalle-pedido-cab{
+        font-size: 23px;        
+    }
+</style>
+
+<section class="breadcrumb-area">
+    <div class="banner-bg-img"></div>
+    <div class="banner-shape-1"><img src="assets/img/banner/shape-1.png" alt="img"></div>
+    <div class="banner-shape-2"><img src="assets/img/banner/shape-2.png" alt="img"></div>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 align-self-center">
+                <div class="banner-inner text-center">
+                    <h3>!Algo sucedio!
+                    </h3>
+                    <h1>PENDIENTE
+                    </h1>
+                    <nav aria-label="breadcrumb">
+                        <ul class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="<?= $rel_rel ?>inicio">Inicio</a></li>                            
+                            <li class="breadcrumb-item active" aria-current="page">Pago pendiente</li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- checkout area start -->
+<div class="checkout-area pd-top-120 pd-bottom-120" id="vue-content-checkout">
+     <div class="container">
+         <div class="row justify-content-center">
+             <div class="col-lg-7">
+                 <div class="bill-payment-wrap">
+                     <h5 class="w-100 text-center">Datos de tu orden
+                     </h5>
+                     <form class="default-form-wrap style-2">
+                         <div class="row">
+                             <div class="col-md-12">
+                                 <span class="label">Nombre: <Strong><?= $response["NOMBRE"] . " " . $response["APELLIDOS"] ?></Strong></span>
+                                 Fecha: <strong><?= date_format(date_create($response["FECHA_CREACION"]), "d/m/Y") ?></strong>
+                                 
+                             </div>                            
+                             <div class="col-md-12">
+                                 <span>Contacto: <strong><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol"></span><?= $response["TELEFONO"] . " / " . $response["EMAIL"] ?></bdi></span></strong></span>                                 
+                             </div>  
+                             <div class="col-md-12">
+                                 <span>Dirección: <strong><?= $response["ESTADO"] . ", " . $response["PAIS"] . ", " . $response["MUNICIPIO"] . ", " . $response["CALLE"] . " No. " . $response["NUM_EXTERIOR"] . " No. int" . $response["NUM_INTERIOR"] ?></strong></span>                                
+                             </div>
+                             <div class="col-md-12 tbl-detalle-pedido">
+                             <h2 class="text-center">Detalles del pedido</h2>
+                                <table class="col-md-12">
+                                    <thead class="border-bottom border-warning">
+                                        <tr>
+                                            <th class="col-md-6 tbl-detalle-pedido-cab">Producto</th>
+                                            <th class="col-md-6 text-end tbl-detalle-pedido-cab">Total</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <?php foreach ($productos as $producto) : ?>
+                                            <tr>
+                                                <td class="pt-2">
+                                                    <a href="#"><?= $producto["NOMBRE"] ?></a> <strong>&times;&nbsp;<?= $producto["CANTIDAD"] ?></strong>
+                                                </td>
+                                                <td class="text-end pt-2">
+                                                    <span>
+                                                        <bdi>
+                                                            <span>&#36;</span>
+                                                            <?= (number_format(intval($producto["CANTIDAD"]) * (float)filter_var($producto["PRECIO"], FILTER_SANITIZE_NUMBER_FLOAT, FILTER_FLAG_ALLOW_FRACTION), 2)) ?>
+                                                        </bdi>
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                        <?php endforeach; ?>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr>
+                                            <th class="pt-2">Subtotal:</th>
+                                            <td class="pt-2 text-end"><span><span>&#036;</span><?= number_format($response["SUBTOTAL"], 2, '.', ',') ?></span></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Envío:</th>
+                                            <td class="text-end"><?php echo $costo_envio->TIPO_ENVIO . ' - ' . $costo_envio->COSTO_ENVIO; ?></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Método de pago:</th>
+                                            <td class="text-end"><?= $response["PAGO_CON"] ?></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Total:</th>
+                                            <td class="text-end"><span><span>&#036;</span><?= number_format($response["TOTAL"], 2, '.', ',') ?></span></td>
+                                        </tr>
+                                        <tr class="border-bottom border-warning">
+                                            <th>Estatus:</th>
+                                            <td class="text-end text-warning fw-bold">Pendiente</span></td>
+                                        </tr>
+                                    </tfoot>
+                                </table>
+                                <br>
+                                <div>
+                                    <div>
+                                        <a class="btn btn-secondary w-100" href="./inicio"> Regresar a inicio</a>
+                                    </div>
+                                </div>
+                                <br>
+                             </div>                             
+                         </div>
+                     </form>
+                 </div>
+             </div>             
+         </div>
+     </div>
+ </div>

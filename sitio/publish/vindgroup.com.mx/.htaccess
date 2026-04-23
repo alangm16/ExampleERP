@@ -1,0 +1,10 @@
+DirectoryIndex login.php
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)$ index.php?view=$1 [L,QSA]
+
+RewriteRule ^(.*)aerogeneradores/([^/]+)$ index.php?view=aerogeneradores&id=$2 [L]
+RewriteRule ^(.*)actividades/([^/]+)$ index.php?view=actividades&id=$2 [L]
+RewriteRule ^(.*)checklist/([^/]+)$ index.php?view=checklist&id=$2 [L]
+RewriteRule ^(.*)reparaciones_aerogenerador/([^/]+)$ index.php?view=reparaciones_aerogenerador&id=$2 [L]

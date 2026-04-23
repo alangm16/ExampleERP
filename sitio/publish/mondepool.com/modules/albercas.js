@@ -1,0 +1,59 @@
+$(document).ready(function(){
+	$(".carousel-albercas").owlCarousel({
+		loop:true,
+		nav:true,
+		autoplay:true,
+		autoplayTimeout:1000,
+		autoplayHoverPause:false,
+		responsive:{
+			0:{
+				items:1
+			},
+			600:{
+				items:2
+			},
+			1000:{
+				items:3
+			}
+		}
+	});
+
+	$(".carousel-modelos").owlCarousel({
+		loop:true,
+		nav:true,
+		autoplay:true,
+		autoplayTimeout:1000,
+		autoplayHoverPause:false,
+		responsive:{
+			0:{
+				items:1
+			},
+			600:{
+				items:1
+			},
+			1000:{
+				items:1
+			}
+		}
+	});
+
+	$(".carousel-modelos2").owlCarousel({
+		loop:true,
+		nav:false,
+		autoplay:true,
+		autoplayTimeout:3000,
+		autoplayHoverPause:false,
+		responsive:{
+			0:{
+				items:1
+			},
+			600:{
+				items:1
+			},
+			1000:{
+				items:1
+			}
+		}
+	});
+});
+

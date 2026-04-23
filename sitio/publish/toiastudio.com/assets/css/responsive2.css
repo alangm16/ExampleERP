@@ -1,0 +1,75 @@
+/* responsive2.css */
+@media (max-width: 1199px) {
+    .col-lg-4 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 991px) {
+    .main-nav {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+}
+
+@media (max-width: 767px) {
+    .site-header {
+        padding: 20px 0;
+    }
+    
+    .header-top {
+        margin-bottom: 20px;
+    }
+    
+    .header-nav {
+        position: relative;
+    }
+    
+    .mobile-menu-btn {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+    
+    .intro-text {
+        font-size: 16px;
+    }
+    
+    .col-lg-4, .col-md-6 {
+        width: 100%;
+    }
+    
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footer-contact {
+        margin-top: 15px;
+    }
+    
+    .video-section {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo a {
+        font-size: 20px;
+    }
+    
+    .intro-section {
+        padding: 20px 0 40px;
+    }
+    
+    .intro-text {
+        font-size: 14px;
+    }
+    
+    .portfolio-content p {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,144 @@
+/* HOME */
+
+.cg__socialIcons span {
+    color: #ffffff;
+    background-color: #fea30b;
+}
+
+footer {
+    background-color: #3a3a3a;
+}
+
+.cg__iconbox-descWrapper > p{
+    color: #ffffff;
+}
+
+.cg__media .cg__media-overlay--style2 {
+    background: #00205c;
+}
+
+.cg__iconBox.cg__iconBox--style2 .cg__iconbox-icon {
+    color: #ffa400;
+}
+
+.cg__newsSection .cg__testimonials-wrapper {
+     width: 100%; 
+}
+
+.cg__cta-titleBlock h2 {
+    color: #fff;
+}
+
+.cg__ctaSection {
+    background-color: #00205c;
+}
+
+.cg__iconBox.cg__iconBox--style4 .cg__iconbox-icon {
+    color: #ffa400;
+}
+
+.cg__factsSection {
+    background-color: #00205c;
+}
+
+.cg__symbol span {
+    background-color: #ffa400;
+}
+
+button, .cg__btn {
+    background-color: #ffa400;
+}
+
+.cg__actionBox.cg__actionBox--style1 .cg__actionBox-elem .cg__actionBox-inner:before {
+    background-color: #00205c;
+}
+
+.cg__actionBox.cg__actionBox--style1 .cg__actionBox-elem {
+    background-color: #00205c;
+}
+
+.cg__actionBox.cg__actionBox--style1 .cg__actionBox-elem:before {
+    background-color: #00205c;
+}
+
+.cg__globalSection .cg__welcomeHeader .cg__welcome-titleContainer {
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.cg__globalSection .cg__welcomeHeader .cg__welcome-titleContainer .cg__symbol {
+    margin-top: 0;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.cg__globalSection .cg__welcomeHeader {
+    padding-bottom: 20px;
+}
+
+/* SERVICES */
+#services-why-to-choose-us .cg__globalSection{
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+#services-why-to-choose-us .cg__welcomeHeader .cg__welcome-subtitle h2{
+    font-size: 18px;
+}
+
+/* CONTACT */
+.cg__contactForm-section .cg__welcomeHeader .cg__welcome-titleContainer {
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+#contact-social-networks .card-sn .cg__iconbox-icon {
+    font-size: 60px;
+}
+
+#contact-social-networks .card-sn .link h3{
+    transition: .4s;
+}
+
+#contact-social-networks .card-sn .link:hover h3 {
+    color: #0E5295;
+}
+
+#contact-social-networks .card-sn .cg__iconBox {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px 0px;
+    margin: 30px 0px;
+    transition: .4s;
+}
+
+#contact-social-networks .card-sn:hover .cg__iconBox{
+    border-color: transparent;
+    box-shadow: 0 0 30px rgb(0 0 0 / 8%)
+}
+
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 120px;
+    right: 5px;
+    z-index: 999;
+    opacity: 1;
+    visibility: visible;
+}
+
+.whatsapp-fixed-a{
+    display: block;
+    height: 60px;
+    width: 60px;
+    line-height: 60px;
+    text-align: center;
+    border-radius: 30px;
+    -webkit-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -moz-box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 0 15px 6px rgba(0,0,0,0.1);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-size: 32px;
+    color: #ffffff;
+    background: #17a943;
+} 

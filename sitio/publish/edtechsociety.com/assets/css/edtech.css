@@ -1,0 +1,187 @@
+#main-logo{
+	width: 265px;
+    position: relative;
+    top: 5px;
+}
+
+#navbarSupportedContent{
+	position: relative;
+    top: -10px;
+}
+
+.social-box a {
+    position: relative;
+    font-size: 20px;
+    color: #fff;
+    margin-right: 20px;
+    -webkit-transition: all 300ms ease;
+    -ms-transition: all 300ms ease;
+    -o-transition: all 300ms ease;
+    -moz-transition: all 300ms ease;
+    transition: all 300ms ease;
+}
+
+.testimonial-section-two {
+    position: relative;
+    overflow: hidden;
+    padding-top: 60px;
+    padding-bottom: 0px;
+    background-color: #f7f7f7;
+}
+
+.btn-style-eight:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    background-color: #0097f3;
+    -webkit-transition: all 0.4s;
+    -moz-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+    -webkit-transform: scale(1, 0.5);
+    transform: scale(1, 0.5);
+}
+
+.btn-style-eight {
+    border: 1px solid #0097f3;
+}
+
+.event-block-two .inner-box h4 {
+    position: relative;
+    font-weight: 600;
+    margin-top: 35px;
+    line-height: 1.4em;
+    width: 85%;
+}
+
+.event-block-two .inner-box h4 a:hover {
+    color: #007bff;
+}
+
+a:hover {
+    color: #007bff;
+}
+
+.servicios-image{
+    width: 85px;
+    position: absolute;
+    right: 30px;
+    top: 10px;
+}
+
+.price-block.style-two .inner-box .price {
+    color: #0097f3;
+}
+
+.btn-style-three {
+    background-color: #ff5773;
+}
+
+.contact-page-section {
+    position: relative;
+    padding: 140px 0px 80px;
+    background-color: #f9f9f9;
+}
+
+.main-footer.style-two {
+    background-color: #015eea;
+}
+
+.main-footer .pattern-layer-three {
+    position: absolute;
+    left: 55px;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-size: inherit;
+    background-repeat: round;
+}
+
+.price-page-section {
+    padding-top: 85px;
+    background-color: #fff;
+}
+
+.price-block.style-two .inner-box {
+    border-radius: 0px;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.15);
+}
+
+.video-section .video-box {
+    color: #00a1ff;
+}
+
+.price-page-section {
+    padding-top: 170px; 
+    background-color: #fff; 
+}
+
+.education-section-four {
+    position: relative;
+    padding-top: 140px;
+    padding-bottom: 35px;
+    padding-top: 170px;
+    background-color: #f9f9f9;
+}
+
+.education-section-four .content-column .inner-column {
+    position: relative;
+    padding-top: 50px;
+    padding-right: 60px;
+}
+
+.event-block-two .inner-box {
+    position: relative;
+    padding: 0px 60px 50px;
+    background-color: #fff;
+    border-radius: 30px 0px 30px 0px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.12);
+    border: 0px solid #ffffff;
+    height: 440px;
+}
+
+.preloader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+    background-color: #ffffff;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/edtech/edtech-loading.gif);
+    background-size: 200px;
+}
+
+.slider-section-two {
+    position: relative;
+    padding-top: 200px;
+    padding-bottom: 120px;
+    overflow: hidden;
+    background-color: #39add1;
+}
+
+.slider-section {
+    position: relative;
+    padding-top: 105px;
+    padding-bottom: 50px;
+    overflow: hidden;
+    background-position: right top;
+    background-repeat: no-repeat;
+}
+
+.border-custom {
+    border-color: #c8cbcf!important
+}
+
+.text-custom-blue {
+    color: #252841 !important;
+}

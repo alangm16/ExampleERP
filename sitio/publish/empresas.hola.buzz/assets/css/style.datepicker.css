@@ -1,0 +1,98 @@
+.ui-datepicker {
+    width: 20%;
+    background: #ffffff;
+    /* Fondo blanco */
+    border: 1px solid #dcdcdc;
+    /* Borde ligero */
+    padding: 10px;
+    /* Padding interno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Sombra sutil */
+    border-radius: 8px;
+    /* Bordes redondeados */
+}
+
+.ui-datepicker-header {
+    background-color: #007bff;
+    /* Fondo azul para el encabezado */
+    color: #ffffff;
+    /* Texto blanco */
+    border-bottom: 1px solid #dcdcdc;
+    /* Borde inferior */
+    padding: 5px;
+    /* Padding interno */
+    border-radius: 8px 8px 0 0;
+    /* Redondear solo las esquinas superiores */
+}
+
+.ui-datepicker-title {
+    font-weight: bold;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.ui-datepicker-calendar {
+    margin: 10px 0;
+    /* Espaciado alrededor del calendario */
+}
+
+.ui-datepicker-calendar td a {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9ecef;
+    /* Fondo gris claro para los días */
+    border-radius: 50%;
+    /* Redondear los bordes de los días */
+    padding: 5px;
+    color: #495057;
+    /* Color del texto */
+}
+
+.ui-datepicker-calendar .ui-datepicker-today a {
+    background-color: #ffc107;
+    /* Fondo amarillo para el día actual */
+    color: #212529;
+    /* Texto oscuro para el día actual */
+    margin: 0;
+    color: #212529;
+    /* Color del texto del día actual */
+    border-radius: 50%;
+    /* Esto asegura que sea un círculo */
+    width: 30px;
+    /* Ajusta el tamaño del círculo */
+    height: 30px;
+    /* Asegura que el ancho y el alto sean iguales */
+    display: inline-block;
+    /* Esto es necesario para que se aplique el tamaño al enlace */
+    line-height: 30px;
+    /* Centra el texto verticalmente */
+    text-align: center;
+    /* Centra el texto horizontalmente */
+    padding: 0;
+    /* Elimina el padding extra */
+}
+
+
+.ui-datepicker-calendar td a:hover {
+    background-color: #007bff;
+    /* Fondo azul al pasar el cursor */
+    color: #ffffff;
+    /* Texto blanco al pasar el cursor */
+}
+
+
+.ui-datepicker-prev,
+.ui-datepicker-next {
+    top: 0;
+    /* Alinear los botones de navegación al centro vertical */
+    color: #ffffff;
+    /* Color de los botones */
+}
+
+.datepicker table tr td.disabled,
+.datepicker table tr td.disabled:hover {
+    background: #eee !important;
+}

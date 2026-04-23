@@ -1,0 +1,37 @@
+<?php
+ 
+require $_SERVER["DOCUMENT_ROOT"] . "/dev/polo/cleverpanel/api/common/medoolib/medoo.php";
+
+use Medoo\Medoo;
+
+$database = new Medoo([
+	// required
+	'database_type' => 'mysql',
+	'database_name' => 'CLEVER_CLEVERPANEL_DEV',
+	'server' => 'localhost',
+	'username' => 'clever',
+	'password' => 'cl3v3rt3chn0l0gy',
+	'charset' => 'utf8',
+ 
+	// [optional]
+	'port' => 3306,
+ 
+	// [optional] Table prefix
+	//'prefix' => 'PREFIX_',
+ 
+	// driver_option for connection, read more from http://www.php.net/manual/en/pdo.setattribute.php
+	'option' => [
+		PDO::ATTR_CASE => PDO::CASE_NATURAL
+	]
+]);
+ 
+//echo "ok";
+//Ejemplo de medoo
+/*
+$database->insert("USUARIO_EXPERTISE", [
+	"ID_USUARIO" => 1,
+	"ID_EXPERTISE" => 2
+]);
+*/
+
+?>

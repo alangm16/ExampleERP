@@ -1,0 +1,91 @@
+.menus_resp {
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    object-fit: fill;
+}
+
+.menu {
+    position: absolute;
+    right: 2rem;
+    top: 3rem;
+}
+
+.row-flex {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.row-flex .column {
+    width: 50%;
+}
+
+.row-flex .column:last-child {
+    display: grid;
+    place-items: center;
+}
+
+.person-img {
+    width: 100%;
+}
+
+.container .row .col-12 .bottom-area {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.center {
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .Footer_columns {
+        width: 50%;
+    }
+}
+
+@media (max-width: 870px) {
+    .menu {
+        display: flex;
+        margin: 0;
+    }
+    #password {
+        width: 100% !important;
+    }
+    #password1 {
+        width: 100% !important;
+        margin-left: 0px !important;
+    }
+}
+
+@media (max-width: 750px) {
+    .row-flex .column {
+        width: 70%;
+    }
+    .row-flex .column:last-child {
+        padding: 4rem 0;
+    }
+    .container .row .col-12 .bottom-area {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 470px) {
+    .row-flex .column {
+        width: 100%;
+    }
+    .row-flex .column:last-child {
+        padding: 2rem 0;
+    }
+}
+
+@media (max-width: 414px) {
+    .menu {
+        margin-top: -1.6rem;
+    }
+    .Footer_columns {
+        width: 100%;
+    }
+}

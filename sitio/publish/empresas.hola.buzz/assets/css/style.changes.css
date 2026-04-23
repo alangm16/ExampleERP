@@ -1,0 +1,37 @@
+@media (min-width: 992px) {
+  .content {
+    padding-bottom: 25px;
+  }
+  .footer-fixed .content {
+    padding-bottom: 60px;
+  }
+}
+
+.user-profile-img,
+.nav-item.dropdown {
+  position: fixed;
+  top: 0;
+  right: 20px;
+  margin: 10px;
+  padding: 0 25px;
+}
+
+.nav-item.dropdown {
+  top: 10px;
+}
+
+.user-profile-img {
+  right: 0;
+}
+
+.mt-8,
+.my-8 {
+  margin-top: 0 !important;
+}
+
+.pb-8,
+.py-8 {
+  padding-bottom: 0 !important;
+}
+
+

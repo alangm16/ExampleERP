@@ -1,0 +1,6 @@
+User-agent: *
+
+Allow: /
+
+# Ubicación del sitemap
+Sitemap: https://foodforlifeinstitute.com/sitemap.xml

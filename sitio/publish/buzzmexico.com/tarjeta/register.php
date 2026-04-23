@@ -1,0 +1,201 @@
+<?php
+session_start();
+require "../../../functions/apiserver.php";
+if ($_REQUEST["logout"] == "true") {
+    session_unset();
+    session_destroy();
+}
+$token = '98c29c20f90a9cf47f6717b31de9f05e';
+
+$opts = [
+    "http" => [
+        "method" => "GET",
+        "header" =>
+        "token: " . $token . " \r\n"
+    ]
+];
+$context = stream_context_create($opts);
+
+$response = null;
+if (@$_REQUEST['t']) {
+    $response = file_get_contents($global_apiserver . '/public/usuarios/getbytoken/usuario/publico/?t=' . $_REQUEST['t'], false, $context);
+}
+
+
+
+$user = null;
+$resUser = null;
+
+if (!is_null($_SESSION['login_buzz']) and $_SESSION['login_buzz']) {
+    $responsePermalink = file_get_contents($global_apiserver . '/public/buzzmexico/usuario/byemail/?email='.$_SESSION['usuario']->EMAIL, false, $context);
+    $responsePermalink = json_decode($responsePermalink);
+    if($responsePermalink->response === 'success') {
+        $permalink = $responsePermalink->data->PERMALINK;
+        header('Location:'."../configuracion-perfil/".$permalink);
+    }
+
+}
+
+if(@$_POST and sizeof($_POST) > 0 and $_POST['email'] !== '') {
+    $url = "/public/usuarios/login/usuarios/publicos/?";
+    $url .= 'email='.$_POST['email'].'&';
+    $url .= 'pass='.$_POST['password'];
+    $resUser = file_get_contents($global_apiserver .$url, false, $context);
+    $user = json_decode($resUser);
+    
+    if($user->response === 'success') {
+        $_SESSION['login_buzz'] = true;
+        $_SESSION['usuario'] = $user->data;
+        // $_SESSION['sesion'] = $user->data->HASH;
+    } else {
+        unset($_SESSION['login_buzz']);
+        unset($_SESSION['usuario']);
+        unset($_SESSION['sesion']);
+    }
+}
+
+?>
+
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description" content="BUZZ México">
+    <meta name="keywords" content="Tarjetas de presentación">
+    <meta name="author" content="BUZZ México">
+    <meta content="A fully featured admin theme which can be used to build CRM, CMS, etc." name="description" />
+    <meta content="Coderthemes" name="author" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>BUZZ | Login</title>
+    <link rel="stylesheet" href="../tarjeta/assets/css/buzz.css" type="text/css">
+    <!-- App favicon -->
+    <!-- <link rel="shortcut icon" href="../tarjeta/assets-panel/images/favicon.ico"> -->
+    <!-- App css -->
+    <link href="../tarjeta/assets-panel/css/config/default/bootstrap.min.css" rel="stylesheet" type="text/css" id="bs-default-stylesheet" />
+    <link href="../tarjeta/assets-panel/css/config/default/app.min.css" rel="stylesheet" type="text/css" id="app-default-stylesheet" />
+    <link href="../tarjeta/assets-panel/css/config/default/bootstrap-dark.min.css" rel="stylesheet" type="text/css" id="bs-dark-stylesheet" disabled="disabled" />
+    <link href="../tarjeta/assets-panel/css/config/default/app-dark.min.css" rel="stylesheet" type="text/css" id="app-dark-stylesheet" disabled="disabled" />
+    <!-- icons -->
+    <link href="../tarjeta/assets-panel/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <script>
+        <?php echo 'var global_token = "' . $token . '";'; ?>
+        var token_reset_request = `<?= $_REQUEST['t'] ?>`;
+        var userByToken = 'invalid-token';
+        var login_response = 'no_login';
+    </script>
+    <?php if(@$_REQUEST['t']):?>
+        <script>
+            userByToken = JSON.parse(`<?= $response ?>`).data || 'invalid-token';
+        </script>
+    <?php endif;?>
+    <?php if(!is_null($resUser)):?>
+        <script>
+            login_response = JSON.parse(`<?=$resUser?>`).response || 'invalid_login';
+            if(login_response === 'success') {
+                var login_user_access = `<?=$_SESSION['usuario']->EMAIL?>`;
+                console.log(login_user_access);
+            }
+        </script>
+    <?php endif;?>
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VWQJ5JWDDF">
+    </script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-VWQJ5JWDDF');
+    </script>
+    
+</head>
+
+<body class="loading authentication-bg authentication-bg-pattern">
+    <div class="account-pages my-5"id="vue-content">
+        <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6 col-xl-4">
+                        <div class="text-center mb-4">   
+                            <a href="index.html">
+                                <img src="../tarjeta/assets/img/logo-buzz-sm.png" alt="" height="22" class="mx-auto">
+                                <!-- :src="`../tarjeta/assets/img/${data_status.icon}`"  -->
+                            </a>
+                        </div>
+                        <div class="card">
+                            <div class="card-body p-4">
+                                
+                                <div class="text-center mb-4">
+                                    <h4 class="text-uppercase mt-0 mb-3" v-cloak :style="{ 'display': status !== 'reset-password' ? 'none' : '' }">{{data_status.text}}</h4>
+                                    <p v-if="status === 'forget-password' " class="text-muted mb-0 font-13">
+                                        Ingresa la dirección de tu correo elecrónico y te enviaremos un email con un link para recuperar tu contraseña.  
+                                    </p>
+                                </div>
+
+                                <form id="form" method="POST" @submit="login">
+                                    <div v-if="status !== 'reset-password'" class="mb-3">
+                                        <label for="emailaddress" class="form-label mt-0">Correo electrónico</label>
+                                        <input id="email_user" type="email" required class="form-control" data-error="El correo es obligatorio" v-model="auth.email" name="email">
+                                        <span class="text-danger" v-cloak :style="{ 'display': messages_error.email ? 'block' : 'none' }">{{messages_error.email}}</span>
+                                    </div>
+
+                                    <div v-if="status !== 'forget-password'" class="mb-3">
+                                        <label for="password" class="form-label mt-0">{{status === 'access' ? 'Contraseña': 'Nueva contraseña'}}</label>
+                                        <input type="password" class="form-control" id="password_user" data-error="La contraseña es obligatoria" v-model="auth.password" name="password">
+                                        <span class="text-danger" v-cloak :style="{ 'display': messages_error.password ? 'block' : 'none' }">{{messages_error.password}}</span>
+                                    </div>
+
+                                    <div v-if="status === 'reset-password'" class="mb-3">
+                                        <label for="password" class="form-label mt-0">Repetir contraseña</label>
+                                        <input type="password" class="form-control" data-error="La contraseña es obligatoria" v-model="auth.password_confirm">
+                                        <span class="text-danger" v-cloak :style="{ 'display': messages_error.password_confirm ? 'block' : 'none' }">{{messages_error.password_confirm}}</span>
+                                    </div>
+
+                                    <div class="mb-3 d-grid text-center">
+                                        <input type="submit" class="btn btn-primary c-pointer" :value="data_status.button" @click="login">
+                                    </div>
+                                </form>
+
+                            </div> <!-- end card-body -->
+                        </div>
+                        <!-- end card -->
+
+                        <div class="row mt-3">
+                            <div class="col-12 text-center">
+                                <p> 
+                                    <a @click="status = (status === 'access') ? 'forget-password': 'access'" class="ms-1 c-pointer font-weight-bolder text-dark"><strong v-cloak>{{data_status.aux}}</strong></a>
+                                </p>
+                                <p class="font-weight-bolder text-dark">¿Aún no tienes cuenta? <a href="../register" class="text-dark ms-1"><b>Registrate</b></a></p>
+                            </div> <!-- end col -->
+                        </div>
+                        <!-- end row -->
+
+                    </div> <!-- end col -->
+                </div>
+                <!-- end row -->
+        </div>
+        <!-- end container -->
+    </div>
+        <!-- end page -->
+   
+
+    <!-- Vendor js -->
+    <script src="../tarjeta/assets-panel/js/vendor.min.js"></script>
+    <!-- App js -->
+    <script src="../tarjeta/assets-panel/js/app.min.js"></script>
+
+    <script src="<?php echo $global_sitio_server; ?>/functions/apiserver.js"></script>
+    <script src="<?php echo $global_sitio_server; ?>/functions/vue.js"></script>
+    <script src="<?php echo $global_sitio_server; ?>/functions/axios.min.js"></script>
+    <script src="<?php echo $global_sitio_server; ?>/functions/sweetalert2.all.min.js"></script>
+
+    <script>
+        const status = `<?= $_REQUEST['status'] ?>`;
+    </script>
+    <script src="../tarjeta/login.js"></script>
+</body>
+
+</html>

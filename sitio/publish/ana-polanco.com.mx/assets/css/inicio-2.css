@@ -1,0 +1,52 @@
+/* ==== header ==== */
+.header-v3 .header_content .container .header_menu .menu li a .tamano {
+    object-fit: cover;
+}
+
+.header-v3 .header_content .container .logo-nav-mobile {
+    display: none;
+}
+
+.header-v3 .text-menu li a {
+    font-family: 'Neutraface Book' !important;
+    color: #6f6d6d !important;
+}
+
+.header-v3 .text-menu li a .btn-link {
+    font-family: 'Neutraface Book' !important;
+}
+
+@media only screen and (max-width: 1200px) {
+    .header-v3 .header_mobile .container .logo-nav-mobile {
+        display: flex;
+        justify-content: center;
+    }
+
+    .header-v3 .header_mobile .container .logo-nav-mobile a .tamano {
+        object-fit: cover;
+    }
+
+    .header-v3 .header_mobile .container .header_menu .menu .logo-nav {
+        display: none;
+    }
+}
+
+/*=================== inicio-2 ===================*/
+.section-check-availability .container .btn-group.btn-check-ava .btn-ca {
+    font-family: 'Neutraface Book' !important;
+}
+
+@media only screen and (max-width: 991.5px) {
+    .section-check-availability .container .btn-group.btn-check-ava {
+        margin-top: 40px;
+    }
+}
+
+.section-check-availability .accomd-modations-header .heading {
+    font-family: 'Neutraface Book' !important;
+    color: #e1bd85;
+}
+
+.section-home-about .text .btn-custom {
+    font-family: 'Neutraface Book' !important;
+}
